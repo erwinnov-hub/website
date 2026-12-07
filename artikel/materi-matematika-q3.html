@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rangkuman materi UAS Matematika Qonuni 3 Ikhwan: nilai tempat, operasi hitung, KPK, FPB, bilangan prima, bilangan bulat, perpangkatan, dan akar kuadrat.">
+  <meta name="theme-color" content="#173b35">
+  <title>Rangkuman UAS Matematika Qonuni 3 | ERWINNOV</title>
+  <style>
+    :root{--ink:#18312d;--muted:#64736f;--green:#1d5148;--green2:#e9f2ee;--gold:#d5a84b;--paper:#fbfcfa;--line:#e2e9e5;--white:#fff;--shadow:0 12px 35px rgba(23,59,53,.08)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:95px}
+    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:var(--green)}
+    .topbar{background:#173b35;color:white}
+    .top-inner{max-width:1120px;margin:auto;padding:15px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{font-weight:850;letter-spacing:.13em;font-size:1.05rem;color:white;text-decoration:none}
+    .brand span{color:#e7c36f}
+    .topnav{display:flex;gap:20px;font-size:.9rem}
+    .topnav a{color:#e6efeb;text-decoration:none}
+    .hero{background:linear-gradient(125deg,#173b35,#245d50);color:white;overflow:hidden}
+    .hero-inner{max-width:1120px;margin:auto;padding:68px 24px 62px;display:grid;grid-template-columns:1.4fr .6fr;gap:38px;align-items:center}
+    .eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;font-weight:750;color:#e7c36f}
+    h1{font-size:clamp(2.15rem,5vw,3.8rem);line-height:1.12;letter-spacing:-.045em;margin:13px 0 18px}
+    .hero p{max-width:680px;color:#e0ece7;font-size:1.08rem;margin:0}
+    .hero-card{border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);border-radius:22px;padding:25px}
+    .hero-card .big{font-size:2.7rem;font-weight:850;line-height:1;color:#f1d58e}
+    .hero-card small{display:block;color:#e0ece7;margin-top:10px}
+    .crumb{max-width:1120px;margin:0 auto;padding:18px 24px;color:var(--muted);font-size:.85rem}
+    .layout{max-width:1120px;margin:0 auto;padding:0 24px 70px;display:grid;grid-template-columns:255px minmax(0,1fr);gap:38px;align-items:start}
+    aside{position:sticky;top:18px;background:white;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}
+    aside h2{font-size:.82rem;text-transform:uppercase;letter-spacing:.1em;margin:0 0 12px;color:var(--muted)}
+    .toc{display:grid;gap:5px}
+    .toc a{padding:7px 10px;border-radius:9px;text-decoration:none;font-size:.91rem;color:#35534d}
+    .toc a:hover{background:var(--green2);color:var(--green)}
+    .content{min-width:0}
+    .intro{background:var(--green2);border:1px solid #d6e6de;border-radius:16px;padding:19px 22px;margin-bottom:25px}
+    .intro strong{color:var(--green)}
+    section.topic{background:white;border:1px solid var(--line);border-radius:18px;padding:27px 30px;margin:0 0 19px;box-shadow:0 5px 18px rgba(23,59,53,.035)}
+    .topic h2{font-size:1.35rem;line-height:1.3;margin:0 0 13px;letter-spacing:-.02em}
+    .num{display:inline-grid;place-items:center;width:31px;height:31px;border-radius:10px;background:var(--green2);color:var(--green);font-size:.9rem;margin-right:9px}
+    h3{font-size:1.02rem;margin:22px 0 7px;color:#244d43}
+    p{margin:8px 0}
+    ul,ol{padding-left:23px}
+    li{padding:2px 0}
+    .math{font-family:Georgia,serif;background:#f5f8f6;border:1px solid #e8efeb;border-radius:10px;padding:11px 15px;margin:12px 0;text-align:center;font-size:1.08rem;overflow-x:auto}
+    .note{border-left:4px solid var(--gold);background:#fff9ec;padding:12px 15px;border-radius:0 10px 10px 0;margin:14px 0}
+    .good{border-left-color:#3b8b70;background:#f0f8f4}
+    table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.94rem}
+    th,td{padding:9px 11px;border-bottom:1px solid var(--line);text-align:left}
+    th{background:#f3f7f4;color:#35534d}
+    .twocol{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .mini{background:#f7faf8;border:1px solid var(--line);border-radius:12px;padding:14px}
+    .mini b{display:block;color:var(--green);margin-bottom:5px}
+    .practice{background:#173b35;color:white;border-radius:18px;padding:27px 30px;margin-top:25px}
+    .practice h2{margin-top:0}
+    .practice p{color:#e2ece7}
+    .practice ol{color:white}
+    .answers{margin-top:14px}
+    details{border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:10px 14px}
+    summary{cursor:pointer;font-weight:700}
+    .progress-wrap{margin-top:15px}
+    .progress-label{display:flex;justify-content:space-between;font-size:.85rem;color:var(--muted)}
+    .progress{height:8px;background:#e8efeb;border-radius:99px;overflow:hidden;margin:7px 0 12px}
+    .progress span{display:block;height:100%;width:0;background:#3c8b70;transition:width .2s}
+    .checklist label{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px solid var(--line);cursor:pointer}
+    .checklist input{margin-top:6px;accent-color:var(--green)}
+    footer{background:#102c27;color:#dce8e2;padding:28px 24px;text-align:center;font-size:.88rem}
+    footer strong{color:#f0d58e;letter-spacing:.12em}
+    @media(max-width:800px){.hero-inner{grid-template-columns:1fr;padding-top:48px}.hero-card{max-width:330px}.layout{grid-template-columns:1fr;gap:20px}aside{position:relative;top:auto}.toc{grid-template-columns:1fr 1fr}.twocol{grid-template-columns:1fr}}
+    @media(max-width:520px){.top-inner{padding:13px 18px}.topnav{gap:12px;font-size:.82rem}.hero-inner{padding:42px 20px}.crumb{padding:14px 20px}.layout{padding:0 14px 45px}.topic{padding:21px 19px!important}.toc{grid-template-columns:1fr 1fr}.practice{padding:23px 20px}}
+  </style>
+</head>
+<body>
+<header class="topbar">
+  <div class="top-inner">
+    <a class="brand" href="/">ERWIN<span>NOV</span></a>
+    <nav class="topnav" aria-label="Navigasi utama">
+      <a href="/edu/">EDU</a><a href="/artikel/">Artikel</a><a href="/">Beranda</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="eyebrow">Ruang Belajar · Matematika</div>
+      <h1>Rangkuman Materi<br>UAS Matematika</h1>
+      <p>Bekal belajar Qonuni 3 Ikhwan untuk memahami konsep, mengingat rumus, dan menyelesaikan soal dengan teliti.</p>
+    </div>
+    <div class="hero-card">
+      <div class="big">Q3</div>
+      <strong>Qonuni 3 Ikhwan</strong>
+      <small>Ujian Akhir Semester Ganjil · Tahun 2026</small>
+    </div>
+  </div>
+</section>
+
+<div class="crumb"><a href="/">Beranda</a> / <a href="/artikel/">Artikel</a> / Matematika Qonuni 3</div>
+
+<div class="layout">
+  <aside>
+    <h2>Daftar Materi</h2>
+    <nav class="toc">
+      <a href="#nilai-tempat">01 · Nilai tempat</a>
+      <a href="#operasi">02 · Operasi hitung</a>
+      <a href="#campuran">03 · Operasi campuran</a>
+      <a href="#faktor-kelipatan">04 · Faktor & kelipatan</a>
+      <a href="#prima">05 · Bilangan prima</a>
+      <a href="#kpk">06 · KPK</a>
+      <a href="#fpb">07 · FPB</a>
+      <a href="#pangkat">08 · Pangkat dua</a>
+      <a href="#akar">09 · Akar kuadrat</a>
+      <a href="#bulat">10 · Bilangan bulat</a>
+      <a href="#cerita">11 · Soal cerita</a>
+      <a href="#cek-belajar">Cek belajar</a>
+    </nav>
+  </aside>
+
+  <main class="content">
+    <div class="intro">
+      <strong>Petunjuk belajar:</strong> Baca penjelasan, perhatikan contoh, lalu coba kerjakan latihan tanpa melihat pembahasan. Matematika bukan hanya menghafal hasil, tetapi memahami cara memperoleh hasil tersebut.
+    </div>
+
+    <section class="topic" id="nilai-tempat">
+      <h2><span class="num">01</span>Mengenal Nilai Tempat Bilangan</h2>
+      <p>Setiap angka dalam suatu bilangan mempunyai nilai tempat. Nilai angka ditentukan oleh posisinya.</p>
+      <table><thead><tr><th>Nilai tempat</th><th>Contoh nilai angka 5</th></tr></thead><tbody>
+        <tr><td>Ratusan ribu</td><td>500.000</td></tr><tr><td>Puluhan ribu</td><td>50.000</td></tr><tr><td>Ribuan</td><td>5.000</td></tr><tr><td>Ratusan</td><td>500</td></tr><tr><td>Puluhan</td><td>50</td></tr><tr><td>Satuan</td><td>5</td></tr>
+      </tbody></table>
+      <h3>Contoh</h3>
+      <p>Pada bilangan <b>570.400</b>, angka 5 menempati nilai ratusan ribu, sedangkan angka 7 menempati nilai puluhan ribu.</p>
+      <p>Bilangan <b>807.040</b> dibaca: <b>delapan ratus tujuh ribu empat puluh</b>.</p>
+      <div class="note">Perhatikan posisi angka nol. Nol tetap menempati tempat tertentu meskipun tidak menambah nilai bilangan.</div>
+    </section>
+
+    <section class="topic" id="operasi">
+      <h2><span class="num">02</span>Operasi Hitung Dasar</h2>
+      <div class="twocol">
+        <div class="mini"><b>Penjumlahan (+)</b>Menggabungkan dua bilangan atau lebih.<div class="math">570.400 + 396.625 = 967.025</div></div>
+        <div class="mini"><b>Pengurangan (−)</b>Mencari selisih atau sisa suatu bilangan.<div class="math">204.204 − 124.124 = 80.080</div></div>
+        <div class="mini"><b>Perkalian (×)</b>Penjumlahan berulang.<div class="math">201 × 32 = 201+201+201+201+...(dan seterusnya hingga 32 kali penjumlahan)= 6.432</div></div>
+        <div class="mini"><b>Pembagian (÷)</b>Membagi menjadi beberapa bagian sama banyak.<div class="math">128 ÷ 8 = 16</div></div>
+      </div>
+      <h3>Contoh soal cerita</h3>
+      <p>Terdapat 7 kotak. Setiap kotak berisi 16 semangka. Jumlah seluruh semangka:</p>
+      <div class="math">7 × 16 = 16+16+16+16+16+16+16 = 112 semangka</div>
+    </section>
+
+    <section class="topic" id="campuran">
+      <h2><span class="num">03</span>Operasi Hitung Campuran</h2>
+      <p>Jika satu soal memuat beberapa operasi hitung, kerjakan dengan urutan berikut:</p>
+      <ol><li>Kerjakan bagian di dalam tanda kurung ().</li><li>Kerjakan perkalian dan pembagian.</li><li>Kerjakan penjumlahan dan pengurangan.</li></ol>
+      <h3>Contoh</h3>
+      <div class="math">13² + 8² − 9²</div>
+      <div class="math">(13x13)+(8x8)</div>
+      <div class="math">= 169 + 64 − 81 = 152</div>
+      <div class="note">Jangan langsung mengerjakan penjumlahan atau pengurangan jika masih ada perkalian atau pembagian yang harus didahulukan.</div>
+    </section>
+
+    <section class="topic" id="faktor-kelipatan">
+      <h2><span class="num">04</span>Faktor dan Kelipatan</h2>
+      <h3>Kelipatan</h3>
+      <p>Kelipatan adalah hasil perkalian suatu bilangan dengan bilangan asli.</p>
+      <p>Contoh lima kelipatan pertama dari 13:</p><div class="math">13x1 = 13, 13x2 = 26, 13x3 = 39, 13x4 = 52, 13x5 = 65</div>
+      <h3>Faktor</h3>
+      <p>Faktor adalah bilangan yang dapat membagi habis suatu bilangan tanpa sisa.</p>
+      <p>Contoh faktor dari 12:</p><div class="math">1 (12:1 = 12), 2 (12:2 = 6), 3 (12:3 = 4), 4 (12:4 = 3), 6 (12:6 = 2), 12 (12:12 = 1)</div>
+    </section>
+
+    <section class="topic" id="prima">
+      <h2><span class="num">05</span>Bilangan Prima</h2>
+      <p>Bilangan prima adalah bilangan asli lebih dari 1 yang mempunyai tepat dua faktor, yaitu 1 dan bilangan itu sendiri.Dengan kata lain bilangan prima adalah bilangan yang bukan hasil kali dari bilangan lain selain 1.</p>
+      <div class="math">2, 3, 5, 7, 11, 13, 17, 19, 23, ...</div>
+      <p>Contoh: 21 bukan bilangan prima karena mempunyai faktor 1, 3, 7, dan 21.</p>
+      <div class="note good"><b>Ingat:</b> 1 bukan bilangan prima. Angka 2 adalah satu-satunya bilangan prima genap.</div>
+    </section>
+
+    <section class="topic" id="kpk">
+      <h2><span class="num">06</span>KPK (Kelipatan Persekutuan Terkecil)</h2>
+      <p>KPK adalah kelipatan terkecil yang sama dari dua bilangan atau lebih.</p>
+      <h3>Contoh: KPK dari 12 dan 8</h3>
+      <p>Kelipatan 12: 12, 24, 36, 48, ...</p><p>Kelipatan 8: 8, 16, 24, 32, ...</p>
+      <div class="math"><b>KPK(12, 8) = 24</b></div>
+      <h3>Kapan menggunakan KPK?</h3>
+      <p>KPK sering digunakan untuk menentukan kapan beberapa kegiatan berulang akan terjadi bersamaan lagi.</p>
+      <p>Habibi belajar tahsin setiap 2 hari sekali dan Habibah setiap 3 hari sekali. Jika mereka belajar bersama pada hari Sabtu, mereka akan bersama lagi 6 hari kemudian, yaitu Jumat.</p>
+      <div class="math">KPK(2, 3) = 6</div>
+    </section>
+
+    <section class="topic" id="fpb">
+      <h2><span class="num">07</span>FPB (Faktor Persekutuan Terbesar)</h2>
+      <p>FPB adalah faktor terbesar yang dapat membagi habis dua bilangan atau lebih.</p>
+      <h3>Contoh: FPB dari 18 dan 36</h3>
+      <p>Faktor 18: 1, 2, 3, 6, 9, 18.</p><p>Faktor 36: 1, 2, 3, 4, 6, 9, 12, 18, 36.</p>
+      <div class="math"><b>FPB(18, 36) = 18</b></div>
+      <p>Jika 18 ubi dan 36 singkong dibagi ke dalam wadah dengan isi setiap wadah sama, wadah terbanyak yang dapat dibuat adalah 18. Setiap wadah berisi 1 ubi dan 2 singkong.</p>
+      <div class="note good"><b>Bedakan:</b> KPK biasanya untuk kejadian berulang yang bersamaan. FPB biasanya untuk membagi benda menjadi kelompok sama banyak sebanyak mungkin.</div>
+    </section>
+
+    <section class="topic" id="pangkat">
+      <h2><span class="num">08</span>Bilangan Berpangkat Dua (Kuadrat)</h2>
+      <p>Pangkat dua berarti mengalikan suatu bilangan dengan dirinya sendiri.</p>
+      <div class="math">a² = a × a</div>
+      <p>Contoh: 13² = 13 × 13 = 169.</p>
+      <table><thead><tr><th>Pangkat</th><th>Hasil</th><th>Pangkat</th><th>Hasil</th></tr></thead><tbody>
+        <tr><td>2²</td><td>4</td><td>8²</td><td>64</td></tr><tr><td>3²</td><td>9</td><td>9²</td><td>81</td></tr><tr><td>4²</td><td>16</td><td>10²</td><td>100</td></tr><tr><td>5²</td><td>25</td><td>11²</td><td>121</td></tr><tr><td>6²</td><td>36</td><td>12²</td><td>144</td></tr><tr><td>7²</td><td>49</td><td>13²</td><td>169</td></tr><tr><td>15²</td><td>225</td><td></td><td></td></tr>
+      </tbody></table>
+      <div class="note">Jangan tertukar: 13² berarti 13 × 13, bukan 13 × 2.</div>
+      <p>Contoh operasi: 8² + 3² = 64 + 9 = 73.</p>
+    </section>
+
+    <section class="topic" id="akar">
+      <h2><span class="num">09</span>Akar Pangkat Dua (Akar Kuadrat)</h2>
+      <p>Akar pangkat dua merupakan kebalikan dari perpangkatan dua.</p>
+      <div class="math">Jika 11² = 121, maka √121 = 11</div>
+      <table><thead><tr><th>Bilangan</th><th>Akar kuadrat</th><th>Bilangan</th><th>Akar kuadrat</th></tr></thead><tbody>
+        <tr><td>4</td><td>2</td><td>36</td><td>6</td></tr><tr><td>9</td><td>3</td><td>49</td><td>7</td></tr><tr><td>16</td><td>4</td><td>64</td><td>8</td></tr><tr><td>25</td><td>5</td><td>81</td><td>9</td></tr><tr><td>100</td><td>10</td><td>121</td><td>11</td></tr><tr><td>144</td><td>12</td><td>169</td><td>13</td></tr><tr><td>225</td><td>15</td><td></td><td></td></tr>
+      </tbody></table>
+      <p>Contoh: √81 + √64 = 9 + 8 = 17.</p>
+    </section>
+
+    <section class="topic" id="bulat">
+      <h2><span class="num">10</span>Bilangan Bulat Positif dan Negatif</h2>
+      <p>Bilangan bulat terdiri atas bilangan negatif, nol, dan bilangan positif.</p>
+      <div class="math">..., −3, −2, −1, 0, 1, 2, 3, ...</div>
+      <h3>Penjumlahan bilangan bulat</h3>
+      <ul><li>Positif + positif: jumlahkan, hasil positif.</li><li>Negatif + negatif: jumlahkan nilainya, hasil negatif.</li><li>Positif + negatif: kurangkan nilai mutlaknya, lalu ikuti tanda bilangan yang nilai mutlaknya lebih besar.</li></ul>
+      <div class="math">(−47) + 34 = −13</div>
+      <h3>Pengurangan bilangan bulat</h3>
+      <p>Mengurangi bilangan negatif sama dengan menambahkan lawannya.</p>
+      <div class="math">a − (−b) = a + b</div>
+      <div class="math">(−18) − (−19) = −18 + 19 = 1</div>
+      <div class="math">23 − (−5) = 23 + 5 = 28</div>
+      <h3>Garis bilangan</h3>
+      <div class="math" style="font-family:system-ui;font-size:1rem">
+        <div style="display:flex;justify-content:space-between;max-width:500px;margin:auto"><span>−5</span><span>−4</span><span>−3</span><span>−2</span><span>−1</span><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div>
+        <div style="height:2px;background:#6b8179;margin:8px 0;position:relative"><span style="position:absolute;left:50%;top:-5px;width:11px;height:11px;border-radius:50%;background:#1d5148"></span></div>
+        <small style="color:#64736f">Ke kanan: nilai bertambah · Ke kiri: nilai berkurang</small>
+      </div>
+      <p>Contoh: 9 + (−5) berarti mulai dari 9, lalu bergerak 5 langkah ke kiri. Hasilnya 4.</p>
+      <p>Contoh: −4 + (−3) berarti mulai dari −4, lalu bergerak 3 langkah ke kiri. Hasilnya −7.</p>
+    </section>
+
+    <section class="topic" id="cerita">
+      <h2><span class="num">11</span>Menyelesaikan Soal Cerita</h2>
+      <p>Bacalah soal dengan teliti. Tentukan informasi yang diketahui, apa yang ditanyakan, lalu pilih operasi hitung yang sesuai.</p>
+      <table><thead><tr><th>Petunjuk dalam soal</th><th>Operasi yang mungkin digunakan</th></tr></thead><tbody>
+        <tr><td>Jumlah seluruhnya, total, digabung</td><td>Penjumlahan</td></tr><tr><td>Sisa, selisih, kekurangan</td><td>Pengurangan</td></tr><tr><td>Setiap kelompok berisi sama banyak</td><td>Perkalian atau pembagian</td></tr><tr><td>Dibagi rata</td><td>Pembagian</td></tr><tr><td>Terjadi bersamaan lagi</td><td>KPK</td></tr><tr><td>Membagi menjadi kelompok sama banyak sebanyak mungkin</td><td>FPB</td></tr>
+      </tbody></table>
+      <h3>Contoh 1 · Menghitung sisa uang</h3>
+      <p>Hasan memiliki Rp272.500. Ia membeli dua kitab seharga Rp128.600 dan Rp12.000.</p>
+      <div class="math">272.500 − (128.600 + 12.000) = Rp131.900</div>
+      <h3>Contoh 2 · Menghitung jumlah benda</h3>
+      <p>Ada 15 kelas. Setiap kelas terdiri atas 12 santri. Jika setiap santri mendapat satu parfum:</p>
+      <div class="math">15 × 12 = 180 parfum</div>
+      <h3>Contoh 3 · Membagi sama rata</h3>
+      <p>Rijal mempunyai 426 buah nangka yang dimasukkan ke dalam 6 kardus.</p>
+      <div class="math">426 ÷ 6 = 71 nangka per kardus</div>
+      <h3>Contoh 4 · Menghitung kekurangan uang</h3>
+      <p>Harga barang Rp20.000. Pembeli baru membayar Rp15.000.</p>
+      <div class="math">20.000 − 15.000 = Rp5.000</div>
+    </section>
+
+    <div class="practice">
+      <h2>Latihan Mandiri</h2>
+      <p>Coba kerjakan soal berikut untuk memeriksa pemahamanmu. Catat langkah pengerjaan, bukan hanya jawabannya.</p>
+      <ol>
+        <li>Pada bilangan 570.400, angka 5 menempati nilai tempat apa?</li>
+        <li>Hitung 324.303 + 196.888.</li>
+        <li>Hitung 7 × 16.</li>
+        <li>Tuliskan lima kelipatan pertama dari 13.</li>
+        <li>Tentukan KPK dari 28 dan 36.</li>
+        <li>Tentukan FPB dari 120 dan 90.</li>
+        <li>Hitung 13².</li>
+        <li>Hitung √121.</li>
+        <li>Hitung (−18) − (−19).</li>
+        <li>Hitung 9 + (−5).</li>
+      </ol>
+      <details class="answers"><summary>Lihat kunci jawaban setelah mencoba</summary>
+        <ol><li>Ratusan ribu.</li><li>521.191.</li><li>112.</li><li>13, 26, 39, 52, 65.</li><li>252.</li><li>30.</li><li>169.</li><li>11.</li><li>1.</li><li>4.</li></ol>
+      </details>
+    </div>
+
+    <section class="topic" id="cek-belajar">
+      <h2>Cek Kesiapan Belajar</h2>
+      <p>Centang materi yang sudah kamu kuasai. Gunakan daftar ini untuk menentukan bagian yang perlu diulang.</p>
+      <div class="progress-wrap">
+        <div class="progress-label"><span>Materi dikuasai</span><b id="count">0 dari 11</b></div>
+        <div class="progress"><span id="bar"></span></div>
+      </div>
+      <div class="checklist" id="checklist">
+        <label><input type="checkbox"> Nilai tempat dan membaca bilangan</label>
+        <label><input type="checkbox"> Penjumlahan, pengurangan, perkalian, pembagian</label>
+        <label><input type="checkbox"> Operasi hitung campuran</label>
+        <label><input type="checkbox"> Faktor dan kelipatan</label>
+        <label><input type="checkbox"> Bilangan prima</label>
+        <label><input type="checkbox"> KPK</label>
+        <label><input type="checkbox"> FPB</label>
+        <label><input type="checkbox"> Perpangkatan dua</label>
+        <label><input type="checkbox"> Akar kuadrat</label>
+        <label><input type="checkbox"> Bilangan bulat dan garis bilangan</label>
+        <label><input type="checkbox"> Soal cerita</label>
+      </div>
+    </section>
+
+    <div class="note"><b>Catatan untuk pendamping belajar:</b> Bertaqwalah kepada Allah dan mohonlah kemudahan kepada-Nya.</div>
+    <p style="color:var(--muted);font-size:.88rem">Materi ini disusun sebagai rangkuman belajar berdasarkan cakupan soal UAS Matematika Qonuni 3 Ikhwan Semester Ganjil 2026.</p>
+  </main>
+</div>
+
+<footer><strong>ERWINNOV</strong><br>Belajar · Bertumbuh · Berkarya</footer>
+<script>
+  (function(){
+    const checks=[...document.querySelectorAll('#checklist input')];
+    const count=document.getElementById('count');
+    const bar=document.getElementById('bar');
+    function update(){
+      const done=checks.filter(x=>x.checked).length;
+      count.textContent=done+' dari '+checks.length;
+      bar.style.width=(done/checks.length*100)+'%';
+    }
+    checks.forEach(x=>x.addEventListener('change',update));
+    update();
+  })();
+</script>
+</body>
+</html>
