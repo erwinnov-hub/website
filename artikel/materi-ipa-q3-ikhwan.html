@@ -1,0 +1,765 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173b35">
+<meta name="description" content="Rangkuman materi UAS IPA Qonuni 3 Ikhwan: mata dan penglihatan, kecepatan, organ reproduksi laki-laki, masa baligh dan menjaga diri, gizi, buah dalam Al-Qur'an dan hadits, siklus air, adaptasi tumbuhan, rantai makanan, dan Matahari.">
+<title>Rangkuman UAS IPA Qonuni 3 Ikhwan | ERWINNOV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --hutan:#173b35;
+  --hutan-2:#24574d;
+  --tinta:#14231f;
+  --redam:#51645f;
+  --kertas:#f3f8f6;
+  --putih:#ffffff;
+  --garis:#d3e1dc;
+  --surya:#e3a72f;
+  --surya-muda:#fdf3d8;
+  --air:#2a7b8e;
+  --air-muda:#e2f1f4;
+  --daun-muda:#e6f2ec;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{
+  margin:0;
+  font-family:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:17px;
+  line-height:1.7;
+  color:var(--tinta);
+  background:var(--kertas);
+}
+a{color:var(--air)}
+a:focus-visible,summary:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--surya);outline-offset:2px}
+
+/* Bilah atas */
+.bilah{background:var(--hutan);color:#fff}
+.bilah-isi{max-width:900px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.bilah a{color:#fff;text-decoration:none}
+.merek{font-weight:700;letter-spacing:.04em}
+.bilah nav a{margin-left:18px;font-size:15px;opacity:.9}
+.bilah nav a:hover{opacity:1;text-decoration:underline}
+
+/* Pembuka */
+.pembuka{background:var(--hutan);color:#fff;padding:44px 20px 64px;position:relative;overflow:hidden}
+.pembuka-isi{max-width:900px;margin:0 auto;position:relative}
+.pembuka .rubrik{margin:0 0 10px;font-size:15px;color:#bfd8d0}
+.pembuka h1{margin:0 0 14px;font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;font-weight:700;max-width:14ch}
+.pembuka p.lead{margin:0 0 22px;max-width:52ch;font-size:1.1rem;color:#dcebe6}
+.identitas{display:inline-flex;gap:14px;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:10px 16px}
+.identitas .q{font-size:1.5rem;font-weight:700;color:var(--surya)}
+.identitas span.t{font-size:15px;line-height:1.4}
+/* sinar matahari di pojok: satu-satunya hiasan */
+.pembuka::after{
+  content:"";position:absolute;right:-90px;top:-90px;width:320px;height:320px;border-radius:50%;
+  background:radial-gradient(circle,var(--surya) 0 26%,rgba(227,167,47,.35) 27% 48%,rgba(227,167,47,.12) 49% 70%,transparent 71%);
+  pointer-events:none;
+}
+
+main{max-width:760px;margin:-28px auto 0;padding:0 20px 60px;position:relative}
+.remah{font-size:14px;color:var(--redam);margin:0 0 18px}
+.remah a{color:var(--redam)}
+.kartu-awal{background:var(--putih);border:1px solid var(--garis);border-radius:16px;padding:22px 24px;margin-bottom:26px}
+.kartu-awal h2{margin:0 0 10px;font-size:1.15rem}
+.daftar{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.daftar a{display:inline-block;padding:6px 12px;border:1px solid var(--garis);border-radius:999px;text-decoration:none;color:var(--hutan);font-size:15px;background:var(--kertas)}
+.daftar a:hover{background:var(--hutan);color:#fff;border-color:var(--hutan)}
+.petunjuk{margin:16px 0 0;padding:12px 14px;background:var(--surya-muda);border-radius:10px;font-size:15.5px}
+
+/* Bab */
+section.bab{background:var(--putih);border:1px solid var(--garis);border-radius:16px;padding:26px 26px 22px;margin:0 0 24px;scroll-margin-top:16px}
+section.bab h2{margin:0 0 12px;font-size:1.5rem;line-height:1.25;color:var(--hutan);display:flex;gap:12px;align-items:baseline}
+section.bab h2 .no{flex:none;font-size:1rem;font-weight:700;color:var(--surya);background:var(--hutan);border-radius:8px;padding:2px 9px}
+section.bab h3{margin:22px 0 8px;font-size:1.1rem;color:var(--hutan-2)}
+section.bab p{margin:0 0 12px}
+section.bab ul,section.bab ol{margin:0 0 14px;padding-left:22px}
+section.bab li{margin-bottom:5px}
+
+/* Tabel */
+.tabel{overflow-x:auto;margin:6px 0 16px;border:1px solid var(--garis);border-radius:10px}
+table{border-collapse:collapse;width:100%;min-width:420px;font-size:15.5px}
+th,td{padding:9px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--garis)}
+th{background:var(--daun-muda);color:var(--hutan);font-weight:700}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:700;white-space:nowrap}
+
+/* Kotak */
+.kotak{border-radius:10px;padding:12px 16px;margin:14px 0;font-size:16px}
+.kotak p{margin:0 0 6px!important}
+.kotak p:last-child{margin-bottom:0!important}
+.kotak.ingat{background:var(--surya-muda);border-left:5px solid var(--surya)}
+.kotak.cara{background:var(--air-muda);border-left:5px solid var(--air)}
+.kotak.beda{background:var(--daun-muda);border-left:5px solid var(--hutan-2)}
+.kotak .jd{font-weight:700;display:block;margin-bottom:3px}
+
+/* Ayat */
+.ayat{margin:14px 0;padding:14px 18px;border-radius:10px;background:var(--hutan);color:#fff}
+.ayat .ar{font-family:"Amiri","Scheherazade New","Noto Naskh Arabic",serif;font-size:1.6rem;line-height:2;direction:rtl;text-align:right;margin:0 0 6px}
+.ayat .arti{margin:0;font-size:15.5px;color:#dcebe6}
+.ayat .rujuk{display:block;margin-top:4px;font-size:14px;color:#bfd8d0}
+
+/* Alur */
+.alur{list-style:none;padding:0!important;margin:10px 0 16px!important;display:flex;flex-wrap:wrap;gap:8px 4px;align-items:center}
+.alur li{margin:0!important;display:flex;align-items:center}
+.alur li span{background:var(--daun-muda);border:1px solid var(--garis);border-radius:8px;padding:5px 11px;font-size:15px;font-weight:700;color:var(--hutan)}
+.alur li:not(:last-child)::after{content:"→";margin-left:6px;color:var(--surya);font-weight:700}
+
+/* Rumus */
+.rumus{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0 16px}
+.rumus div{background:var(--hutan);color:#fff;border-radius:10px;padding:12px 14px;text-align:center}
+.rumus b{display:block;font-size:1.35rem;color:var(--surya)}
+.rumus small{color:#cfe3dc}
+
+/* Pupil interaktif */
+.coba{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center;margin:14px 0;padding:14px 16px;border:1px dashed var(--garis);border-radius:12px;background:var(--kertas)}
+.coba svg{width:150px;height:150px}
+.coba .pupil{transition:r .25s ease}
+.coba label{display:block;font-weight:700;margin-bottom:4px}
+.coba input[type=range]{width:100%;accent-color:var(--hutan)}
+.coba .batas{display:flex;justify-content:space-between;font-size:14px;color:var(--redam)}
+.coba output{display:block;margin-top:8px;font-weight:700;color:var(--hutan)}
+@media (max-width:520px){.coba{grid-template-columns:1fr;justify-items:center}.coba div.kendali{width:100%}}
+
+/* Latihan & kunci */
+ol.soal li{margin-bottom:10px}
+details{border:1px solid var(--garis);border-radius:10px;background:var(--kertas);padding:2px 16px;margin:12px 0}
+summary{cursor:pointer;font-weight:700;padding:10px 0;color:var(--hutan)}
+details ol{padding-left:22px}
+
+/* Cek belajar */
+.cek{list-style:none;padding:0!important}
+.cek li{margin:0 0 4px!important}
+.cek label{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:8px;cursor:pointer}
+.cek label:hover{background:var(--daun-muda)}
+.cek input{width:20px;height:20px;margin-top:3px;accent-color:var(--hutan);flex:none}
+.hitung{display:flex;align-items:center;gap:14px;margin:6px 0 14px;flex-wrap:wrap}
+.hitung strong{font-size:1.2rem;color:var(--hutan)}
+.batang{flex:1;min-width:160px;height:10px;border-radius:999px;background:var(--garis);overflow:hidden}
+.batang i{display:block;height:100%;width:0;background:var(--surya);transition:width .25s ease}
+
+.rujukan ul{font-size:14.5px;color:var(--redam)}
+footer{max-width:760px;margin:0 auto;padding:10px 20px 50px;text-align:center;color:var(--redam)}
+footer b{display:block;color:var(--hutan);letter-spacing:.04em}
+
+@media print{
+  .bilah,.pembuka::after,.coba{display:none}
+  body{background:#fff;font-size:12pt}
+  section.bab,.kartu-awal{border:0;padding:0}
+  details{display:block}
+}
+</style>
+</head>
+<body>
+
+<div class="bilah">
+  <div class="bilah-isi">
+    <a class="merek" href="https://erwinnov.web.id/">ERWINNOV</a>
+    <nav aria-label="Navigasi situs">
+      <a href="https://erwinnov.web.id/edu/">EDU</a>
+      <a href="https://erwinnov.web.id/artikel/">Artikel</a>
+      <a href="https://erwinnov.web.id/">Beranda</a>
+    </nav>
+  </div>
+</div>
+
+<header class="pembuka">
+  <div class="pembuka-isi">
+    <p class="rubrik">Ruang Belajar · Ilmu Pengetahuan Alam</p>
+    <h1>Rangkuman Materi UAS IPA</h1>
+    <p class="lead">Bekal belajar Qonuni 3 Ikhwan untuk memahami konsep, mengingat istilah penting, dan menjawab soal dengan tenang. Setiap bab mengajak kita mengenal tanda-tanda kebesaran Allah di alam.</p>
+    <div class="identitas">
+      <span class="q">Q3</span>
+      <span class="t"><b>Qonuni 3 Ikhwan</b><br>Ujian Akhir Semester Ganjil · Tahun 2026</span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <p class="remah"><a href="https://erwinnov.web.id/">Beranda</a> / <a href="https://erwinnov.web.id/artikel/">Artikel</a> / IPA Qonuni 3</p>
+
+  <div class="kartu-awal">
+    <h2>Daftar Materi</h2>
+    <ul class="daftar">
+      <li><a href="#mata">01 · Mata</a></li>
+      <li><a href="#kecepatan">02 · Kecepatan</a></li>
+      <li><a href="#reproduksi">03 · Organ reproduksi laki-laki</a></li>
+      <li><a href="#baligh">04 · Masa baligh dan menjaga diri</a></li>
+      <li><a href="#gizi">05 · Gizi dan makanan sehat</a></li>
+      <li><a href="#buah">06 · Buah dalam Al-Qur'an dan hadits</a></li>
+      <li><a href="#siklus-air">07 · Siklus air dan air hujan</a></li>
+      <li><a href="#adaptasi">08 · Adaptasi tumbuhan</a></li>
+      <li><a href="#rantai">09 · Rantai makanan</a></li>
+      <li><a href="#matahari">10 · Matahari</a></li>
+      <li><a href="#ayat">11 · Peta ayat dan ilmu</a></li>
+      <li><a href="#latihan">Latihan</a></li>
+      <li><a href="#cek-belajar">Cek belajar</a></li>
+    </ul>
+    <p class="petunjuk"><b>Petunjuk belajar:</b> baca satu bab, tutup halaman, lalu ceritakan ulang dengan kata-katamu sendiri kepada ayah atau ustadz. Jika ada istilah yang belum bisa kamu jelaskan, kembali ke tabelnya. Kerjakan latihan sebelum melihat kunci.</p>
+  </div>
+
+  <!-- 01 MATA -->
+  <section class="bab" id="mata">
+    <h2><span class="no">01</span> Mata dan Cara Kita Melihat</h2>
+    <p>Allah melengkapi kita dengan mata yang bekerja seperti kamera: ada bagian yang memasukkan cahaya, bagian yang memfokuskannya, dan bagian yang menangkap gambarnya.</p>
+
+    <div class="tabel">
+      <table>
+        <thead><tr><th>Bagian</th><th>Ciri dan fungsi</th></tr></thead>
+        <tbody>
+          <tr><td>Kornea</td><td>Lapisan bening paling depan. Melindungi mata dan ikut membelokkan cahaya yang masuk.</td></tr>
+          <tr><td>Iris</td><td>Bagian berwarna yang mengelilingi pupil. Mengatur ukuran pupil.</td></tr>
+          <tr><td>Pupil</td><td>Lubang hitam di tengah iris. Pintu masuk cahaya.</td></tr>
+          <tr><td>Lensa</td><td>Bening dan lentur, terletak di belakang pupil. <b>Memfokuskan cahaya agar jatuh tepat di retina.</b></td></tr>
+          <tr><td>Cairan bening</td><td>Mengisi bola mata dan menjaga bentuknya.</td></tr>
+          <tr><td>Retina</td><td>Lapisan peka cahaya di dinding belakang mata. Menangkap bayangan dan mengubahnya menjadi sinyal saraf.</td></tr>
+          <tr><td>Saraf optik</td><td>Membawa sinyal dari retina ke otak.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Pupil menyesuaikan cahaya</h3>
+    <p>Di tempat terang, pupil <b>mengecil</b> supaya cahaya yang masuk tidak berlebihan. Di tempat redup, pupil <b>membesar</b> supaya lebih banyak cahaya yang masuk. Yang mengatur adalah iris.</p>
+
+    <div class="coba">
+      <svg viewBox="0 0 200 200" role="img" aria-label="Gambar mata dengan pupil yang berubah ukuran">
+        <ellipse cx="100" cy="100" rx="94" ry="70" fill="#fff" stroke="#173b35" stroke-width="4"/>
+        <circle cx="100" cy="100" r="58" fill="#6a4a2d"/>
+        <circle cx="100" cy="100" r="58" fill="none" stroke="#4a331e" stroke-width="3"/>
+        <circle id="pupil" class="pupil" cx="100" cy="100" r="28" fill="#0d1613"/>
+        <circle cx="82" cy="82" r="8" fill="#fff" opacity=".85"/>
+      </svg>
+      <div class="kendali">
+        <label for="cahaya">Atur cahaya di sekitar mata</label>
+        <input id="cahaya" type="range" min="0" max="100" value="50" aria-describedby="hasil-cahaya">
+        <div class="batas"><span>Redup</span><span>Terang</span></div>
+        <output id="hasil-cahaya" for="cahaya" aria-live="polite"></output>
+      </div>
+    </div>
+
+    <h3>Jalannya cahaya sampai kita melihat</h3>
+    <ul class="alur" aria-label="Urutan jalannya cahaya">
+      <li><span>Cahaya dari benda</span></li>
+      <li><span>Kornea</span></li>
+      <li><span>Pupil</span></li>
+      <li><span>Lensa</span></li>
+      <li><span>Retina</span></li>
+      <li><span>Saraf optik</span></li>
+      <li><span>Otak</span></li>
+    </ul>
+    <p>Di retina, bayangan benda terbentuk terbalik. Otaklah yang mengolah sinyal dari saraf optik sehingga kita melihat benda dengan benar.</p>
+
+    <div class="kotak beda">
+      <span class="jd">Jangan tertukar</span>
+      <p><b>Lensa</b> memfokuskan cahaya. <b>Retina</b> menerima bayangan. <b>Pupil</b> mengatur masuknya cahaya. <b>Cairan bening</b> menjaga bentuk bola mata.</p>
+    </div>
+
+    <div class="kotak cara">
+      <span class="jd">Cara membaca gambar bola mata</span>
+      <p>Cari petunjuk bentuknya: bagian bening paling depan adalah kornea; lubang hitam di tengah adalah pupil; benda bening seperti kacang lentil di belakang pupil adalah lensa; lapisan di dinding belakang adalah retina; "tali" yang keluar dari belakang mata adalah saraf optik. Perhatikan ujung anak panah dengan teliti.</p>
+    </div>
+
+    <p><b>Menjaga mata:</b> membaca di tempat yang cukup terang, tidak menatap Matahari langsung, memperbanyak sayur, buah, dan ikan, serta tidak mengucek mata dengan tangan kotor.</p>
+  </section>
+
+  <!-- 02 KECEPATAN -->
+  <section class="bab" id="kecepatan">
+    <h2><span class="no">02</span> Gerak dan Kecepatan</h2>
+    <div class="ayat">
+      <p class="arti">"Maha Suci Allah yang telah memperjalankan hamba-Nya pada malam hari dari Masjidil Haram ke Masjidil Aqsha."
+        <span class="rujuk">QS. Al-Isra': 1. Perjalanan melewati jarak yang jauh dalam waktu yang singkat.</span></p>
+    </div>
+    <p><b>Kecepatan</b> adalah seberapa jauh suatu benda bergerak dalam waktu tertentu.</p>
+    <div class="rumus">
+      <div><b>v = s ÷ t</b><small>kecepatan = jarak ÷ waktu</small></div>
+      <div><b>s = v × t</b><small>jarak = kecepatan × waktu</small></div>
+      <div><b>t = s ÷ v</b><small>waktu = jarak ÷ kecepatan</small></div>
+    </div>
+    <div class="tabel">
+      <table>
+        <thead><tr><th>Besaran</th><th>Satuan yang sering dipakai</th></tr></thead>
+        <tbody>
+          <tr><td>Jarak (s)</td><td>meter (m), kilometer (km)</td></tr>
+          <tr><td>Waktu (t)</td><td>detik, menit, jam</td></tr>
+          <tr><td>Kecepatan (v)</td><td>km/jam, m/detik</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Contoh</h3>
+    <p>Sebuah mobil menempuh 90 km dalam 2 jam. Kecepatannya 90 ÷ 2 = <b>45 km/jam</b>.</p>
+    <p>Jika kecepatan 45 km/jam dipertahankan selama 3 jam, jarak yang ditempuh 45 × 3 = <b>135 km</b>.</p>
+    <h3>Membandingkan</h3>
+    <ul>
+      <li>Waktu <b>sama</b>, jarak <b>lebih jauh</b> → kecepatan <b>lebih besar</b>.</li>
+      <li>Jarak <b>sama</b>, waktu <b>lebih singkat</b> → kecepatan <b>lebih besar</b>.</li>
+    </ul>
+    <div class="kotak ingat">
+      <span class="jd">Soal yang sering menjebak</span>
+      <p>Dua anak berjalan dari rumah yang sama ke tempat yang sama dengan kecepatan yang sama. Waktu yang dibutuhkan juga sama. Jika salah satunya tiba lebih dulu, penyebabnya adalah ia <b>berangkat lebih awal</b>, bukan karena lebih cepat.</p>
+    </div>
+  </section>
+
+  <!-- 03 REPRODUKSI LAKI-LAKI -->
+  <section class="bab" id="reproduksi">
+    <h2><span class="no">03</span> Organ Reproduksi Laki-laki</h2>
+    <p>Allah menciptakan manusia sebagai laki-laki dan perempuan, lalu menyiapkan tubuh masing-masing sesuai tugasnya. Kita mempelajari bagian tubuh ini sebagai <b>ilmu</b>, dengan bahasa yang sopan dan adab yang baik.</p>
+    <div class="ayat">
+      <p class="arti">"Sesungguhnya Kami telah menciptakan manusia dari setetes mani yang bercampur, untuk Kami uji (dengan perintah dan larangan), karena itu Kami jadikan dia dapat mendengar dan melihat."
+        <span class="rujuk">QS. Al-Insan: 2</span></p>
+    </div>
+
+    <div class="tabel">
+      <table>
+        <thead><tr><th>Organ</th><th>Fungsi</th></tr></thead>
+        <tbody>
+          <tr><td>Testis (buah zakar)</td><td>Ada dua. Membuat <b>sperma</b> dan hormon <b>testosteron</b>.</td></tr>
+          <tr><td>Skrotum (kantung zakar)</td><td>Kantung kulit yang melindungi testis. Menjaga suhu testis sedikit lebih dingin daripada suhu tubuh agar sperma dapat berkembang dengan baik.</td></tr>
+          <tr><td>Saluran sperma</td><td>Saluran-saluran kecil yang mengumpulkan sperma dari testis, mematangkannya, lalu mengalirkannya ke depan.</td></tr>
+          <tr><td>Kelenjar (misalnya prostat)</td><td>Membuat cairan yang bercampur dengan sperma menjadi <b>air mani</b>.</td></tr>
+          <tr><td>Penis dan uretra</td><td>Uretra adalah saluran di dalam penis. Dipakai untuk membuang air kecil, dan juga menjadi jalan keluar air mani.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Tiga istilah penting</h3>
+    <div class="tabel">
+      <table>
+        <thead><tr><th>Istilah</th><th>Artinya</th></tr></thead>
+        <tbody>
+          <tr><td>Sperma</td><td>Sel kelamin laki-laki. Sangat kecil, hanya terlihat dengan mikroskop.</td></tr>
+          <tr><td>Air mani</td><td>Cairan yang membawa sperma.</td></tr>
+          <tr><td>Testosteron</td><td>Hormon yang membuat tubuh laki-laki berubah menuju dewasa saat pubertas.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Perjalanan sperma</h3>
+    <ul class="alur" aria-label="Perjalanan sperma">
+      <li><span>Testis</span></li>
+      <li><span>Saluran sperma</span></li>
+      <li><span>Uretra</span></li>
+    </ul>
+    <p>Sperma dibuat di testis, dialirkan lewat saluran sperma, bercampur dengan cairan dari kelenjar, lalu keluar melalui uretra.</p>
+
+    <div class="kotak beda">
+      <span class="jd">Jangan tertukar</span>
+      <p><b>Testis</b> membuat sperma. <b>Skrotum</b> adalah kantung pelindung testis. <b>Uretra</b> adalah saluran untuk air kecil dan air mani. <b>Sperma</b> adalah sel. <b>Testosteron</b> adalah hormon.</p>
+    </div>
+
+    <div class="kotak ingat">
+      <span class="jd">Adab belajar bagian tubuh ini</span>
+      <p>Bagian tubuh ini termasuk aurat. Kita mempelajarinya untuk memahami ciptaan Allah, bukan untuk dijadikan bahan bercanda atau dibicarakan sembarangan. Jika ada yang belum kamu pahami, tanyakan kepada ayah atau ustadz.</p>
+    </div>
+  </section>
+
+  <!-- 04 BALIGH -->
+  <section class="bab" id="baligh">
+    <h2><span class="no">04</span> Tumbuh Besar, Masa Baligh, dan Menjaga Diri</h2>
+    <p>Pada sekitar usia 10 sampai 14 tahun, tubuh anak laki-laki mulai berubah menuju dewasa. Masa ini disebut <b>pubertas</b>. Ada anak yang mengalaminya lebih cepat dan ada yang lebih lambat. Keduanya normal.</p>
+
+    <div class="tabel">
+      <table>
+        <thead><tr><th>Perubahan</th><th>Penjelasan</th></tr></thead>
+        <tbody>
+          <tr><td>Badan</td><td>Tumbuh dengan cepat. Otot dan bahu membesar.</td></tr>
+          <tr><td>Suara</td><td>Menjadi lebih berat karena pengaruh testosteron.</td></tr>
+          <tr><td>Rambut</td><td>Mulai tumbuh di ketiak, di wajah (kumis dan jenggot tipis), dan di bagian tubuh lainnya.</td></tr>
+          <tr><td>Keringat</td><td>Badan lebih mudah berkeringat, sehingga perlu mandi dan berganti pakaian dengan teratur.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="kotak cara">
+      <span class="jd">Tidak perlu malu atau takut</span>
+      <p>Perubahan ini adalah tanda tubuh tumbuh sehat sesuai ciptaan Allah. Jangan mengejek teman yang berubah lebih cepat atau lebih lambat.</p>
+    </div>
+
+    <h3>Tanda baligh anak laki-laki</h3>
+    <p>Menurut kitab <i>Safinatun Najah</i>, anak laki-laki disebut baligh jika:</p>
+    <ol>
+      <li>sudah genap berusia <b>15 tahun</b> menurut kalender hijriah, atau</li>
+      <li>mengalami <b>ihtilam</b>, yaitu keluarnya air mani (misalnya mimpi basah), setelah berusia 9 tahun hijriah.</li>
+    </ol>
+    <p>Cukup salah satu dari tanda itu.</p>
+
+    <div class="ayat">
+      <p class="arti">Nabi shallallahu 'alaihi wa sallam bersabda bahwa beban syariat tidak berlaku bagi tiga golongan: orang yang tidur sampai ia bangun, anak kecil sampai ia baligh (ihtilam), dan orang yang hilang akalnya sampai akalnya kembali.
+        <span class="rujuk">HR. Abu Dawud no. 4403, at-Tirmidzi, dan lainnya, dari Ali bin Abi Thalib radhiyallahu 'anhu</span></p>
+    </div>
+
+    <p>Setelah baligh, seseorang menjadi <b>mukallaf</b>: ia wajib melaksanakan syariat, seperti shalat lima waktu dan puasa Ramadhan, dan amalnya dicatat penuh.</p>
+
+    <div class="kotak ingat">
+      <span class="jd">Jika mengalami mimpi basah</span>
+      <p>Itu bukan hal yang memalukan dan bukan kesalahanmu. Segera beri tahu ayah atau ustadz, lalu mandi. Keluarnya air mani mewajibkan <b>mandi wajib</b> (mandi junub), dan shalat belum boleh dikerjakan sebelum mandi. Tata caranya dipelajari bersama ustadz pada pelajaran fikih.</p>
+    </div>
+
+    <h3>Menjaga diri</h3>
+    <ul>
+      <li><b>Bersih dan suci.</b> Mandi dengan teratur, mengganti pakaian dalam, dan bersuci setelah buang air kecil. Khitan dan memotong kuku termasuk perkara fitrah (HR. Bukhari dan Muslim).</li>
+      <li><b>Menutup aurat.</b> Aurat laki-laki adalah antara pusar sampai lutut. Jangan membukanya di depan orang lain.</li>
+      <li><b>Tubuh adalah amanah.</b> Bagian tubuh pribadi, yaitu bagian yang biasanya tertutup pakaian dalam, tidak boleh dilihat atau disentuh orang lain tanpa alasan yang jelas, misalnya pemeriksaan dokter yang didampingi ayah atau ibu.</li>
+      <li><b>Jika ada yang melanggar.</b> Katakan "Tidak!" dengan tegas, menjauh ke tempat yang ramai, lalu segera ceritakan kepada ayah, ibu, atau ustadz yang tepercaya, walaupun orang itu dikenal atau meminta kamu merahasiakannya. Itu bukan kesalahanmu.</li>
+      <li><b>Jangan malu menuntut ilmu.</b> Tanyakan hal yang belum dipahami kepada ayah atau ustadz, bukan kepada sumber yang tidak jelas.</li>
+    </ul>
+  </section>
+
+  <!-- 05 GIZI -->
+  <section class="bab" id="gizi">
+    <h2><span class="no">05</span> Zat Gizi dan Makanan Sehat</h2>
+    <p>Kita makan agar kuat beribadah dan menjalankan amanah sebagai khalifah di bumi. Karena itu Allah menyuruh kita memperhatikan makanan kita:</p>
+    <div class="ayat">
+      <p class="arti">"Maka hendaklah manusia itu memperhatikan makanannya."
+        <span class="rujuk">QS. 'Abasa: 24</span></p>
+    </div>
+
+    <div class="tabel">
+      <table>
+        <thead><tr><th>Zat gizi</th><th>Fungsi</th><th>Contoh sumber</th></tr></thead>
+        <tbody>
+          <tr><td>Karbohidrat</td><td>Sumber <b>energi</b> utama</td><td>Nasi, jagung, ubi, singkong, roti</td></tr>
+          <tr><td>Protein</td><td>Membangun dan memperbaiki tubuh, membantu tumbuh</td><td>Hewani: ikan, telur, ayam, daging. Nabati: tempe, tahu, kacang-kacangan</td></tr>
+          <tr><td>Lemak</td><td>Cadangan energi, melindungi organ</td><td>Minyak, kacang, alpukat, ikan</td></tr>
+          <tr><td>Vitamin dan mineral</td><td>Menjaga daya tahan, tulang, mata, dan kerja tubuh</td><td>Sayur dan buah</td></tr>
+          <tr><td>Serat</td><td>Melancarkan pencernaan</td><td>Sayur hijau, pepaya, buah-buahan</td></tr>
+          <tr><td>Air</td><td>Mengatur suhu tubuh, mengangkut zat, melancarkan pencernaan</td><td>Air putih</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="kotak beda">
+      <span class="jd">Kelompok protein atau bukan?</span>
+      <p>Nasi dan jagung: karbohidrat. Ikan dan telur: protein hewani. Tempe dan tahu: protein nabati. Jeruk dan pepaya: sumber vitamin dan serat.</p>
+    </div>
+
+    <h3>Gizi seimbang "Isi Piringku"</h3>
+    <p>Pedoman Kementerian Kesehatan RI menganjurkan: <b>separuh piring</b> berisi sayur dan buah, separuh lainnya berisi makanan pokok (karbohidrat) dan lauk (protein). Minumlah air putih kira-kira 8 gelas sehari dan tetap aktif bergerak.</p>
+
+    <h3>Sebab dan akibat</h3>
+    <ul>
+      <li><b>Kurang minum air putih</b> (dehidrasi): haus, pusing, lemas, urine kuning pekat, sulit buang air besar.</li>
+      <li><b>Jarang makan sayur dan buah</b>: sembelit (sulit buang air besar), mudah sakit, sariawan, karena kurang serat, vitamin, dan mineral.</li>
+      <li><b>Sembelit</b>: perbanyak sayur hijau, pepaya, buah, dan air putih; kurangi gorengan, makanan cepat saji, serta permen.</li>
+    </ul>
+
+    <h3>Mengapa kita harus memperhatikan makanan?</h3>
+    <ol>
+      <li>Agar yang kita makan <b>halal dan thayyib</b> (baik dan bergizi).</li>
+      <li>Agar tubuh sehat, kuat, dan berenergi untuk ibadah dan belajar.</li>
+      <li>Agar terhindar dari sakit akibat makanan yang tidak seimbang atau tidak bersih.</li>
+      <li>Karena tubuh adalah amanah dari Allah yang harus dijaga.</li>
+    </ol>
+  </section>
+
+  <!-- 06 BUAH -->
+  <section class="bab" id="buah">
+    <h2><span class="no">06</span> Buah dalam Al-Qur'an dan Hadits</h2>
+    <p>Surah 'Abasa mengajak kita merenungkan bagaimana Allah menumbuhkan makanan dari tanah setelah hujan turun.</p>
+    <div class="ayat">
+      <p class="ar" lang="ar">فَأَنْبَتْنَا فِيهَا حَبًّا ۝ وَعِنَبًا وَقَضْبًا ۝ وَزَيْتُونًا وَنَخْلًا</p>
+      <p class="arti">"Lalu Kami tumbuhkan biji-bijian di bumi itu, anggur dan sayur-sayuran, zaitun dan kurma."
+        <span class="rujuk">QS. 'Abasa: 27-29, dilanjutkan ayat 30-32 tentang kebun-kebun yang lebat, buah-buahan, dan rerumputan</span></p>
+    </div>
+    <div class="tabel">
+      <table>
+        <thead><tr><th>Disebut Allah</th><th>Manfaat</th></tr></thead>
+        <tbody>
+          <tr><td>Biji-bijian</td><td>Sumber karbohidrat dan energi (beras, gandum, jagung).</td></tr>
+          <tr><td>Anggur</td><td>Buah manis yang segar, banyak air, mengandung gula alami dan vitamin.</td></tr>
+          <tr><td>Sayur-sayuran</td><td>Sumber serat, vitamin, dan mineral.</td></tr>
+          <tr><td>Zaitun</td><td>Buahnya dimakan dan minyaknya dipakai untuk memasak.</td></tr>
+          <tr><td>Kurma</td><td>Energi cepat dari gula alami, juga mengandung serat dan mineral.</td></tr>
+          <tr><td>Buah-buahan</td><td>Sumber vitamin dan mineral.</td></tr>
+          <tr><td>Rerumputan</td><td>Makanan hewan ternak, yang kemudian memberi kita daging dan susu.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Pada ayat 32, Allah menyebut semua itu sebagai kenikmatan "untuk kamu dan hewan-hewan ternakmu".</p>
+
+    <h3>Keistimewaan kurma 'ajwah</h3>
+    <p>Rasulullah shallallahu 'alaihi wa sallam bersabda bahwa siapa yang makan <b>tujuh butir kurma 'ajwah</b> di pagi hari, pada hari itu ia tidak akan terkena <b>racun</b> maupun <b>sihir</b>. <i>(HR. Bukhari no. 5445 dan 5769; Muslim no. 2047.)</i> Para ulama menjelaskan bahwa yang dimaksud adalah kurma 'ajwah dari Madinah.</p>
+
+    <div class="kotak beda">
+      <span class="jd">Buah lain yang disebut Allah</span>
+      <p><b>Tin</b> dan <b>zaitun</b> menjadi sumpah Allah pada surah At-Tin ayat 1. Pohon zaitun juga disebut sebagai pohon yang diberkahi pada surah An-Nur ayat 35.</p>
+    </div>
+  </section>
+
+  <!-- 07 SIKLUS AIR -->
+  <section class="bab" id="siklus-air">
+    <h2><span class="no">07</span> Siklus Air dan Air Hujan</h2>
+    <p>Air di bumi tidak habis, melainkan berputar. Urutan terjadinya hujan:</p>
+    <ul class="alur" aria-label="Urutan siklus air">
+      <li><span>Evaporasi</span></li>
+      <li><span>Kondensasi</span></li>
+      <li><span>Presipitasi</span></li>
+    </ul>
+    <div class="tabel">
+      <table>
+        <thead><tr><th>Tahap</th><th>Artinya</th></tr></thead>
+        <tbody>
+          <tr><td>Evaporasi</td><td>Air laut, sungai, dan danau <b>menguap</b> menjadi uap air karena panas Matahari.</td></tr>
+          <tr><td>Kondensasi</td><td>Uap air naik, mendingin, lalu berubah menjadi <b>titik-titik air</b> yang membentuk awan.</td></tr>
+          <tr><td>Presipitasi</td><td>Titik-titik air di awan makin berat lalu <b>jatuh</b> sebagai hujan.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Setelah itu, air hujan mengalir ke sungai dan laut atau meresap ke dalam tanah, lalu siklus dimulai lagi.</p>
+
+    <h3>Apa yang ada dalam air hujan?</h3>
+    <ul>
+      <li>Air hujan berasal dari air yang menguap. Saat menguap, <b>garam dan lumpur tertinggal</b>, sehingga kandungan utama air hujan adalah <b>air murni (H₂O)</b>.</li>
+      <li>Air hujan juga membawa sedikit <b>nitrogen</b> (dalam bentuk nitrat, terutama saat ada petir). Zat inilah yang membantu <b>menyuburkan tanah</b> dan tumbuhan.</li>
+    </ul>
+    <p>Allah menyebutkan rangkaian ini pada 'Abasa ayat 25-27: air dicurahkan, bumi dibelah oleh tumbuhan, lalu tumbuhlah biji-bijian.</p>
+  </section>
+
+  <!-- 08 ADAPTASI -->
+  <section class="bab" id="adaptasi">
+    <h2><span class="no">08</span> Adaptasi Tumbuhan</h2>
+    <p><b>Adaptasi</b> adalah cara makhluk hidup menyesuaikan diri dengan lingkungannya agar dapat bertahan hidup. Allah tidak hanya menciptakan makhluk, tetapi juga membekalinya dengan kemampuan untuk bertahan.</p>
+    <div class="tabel">
+      <table>
+        <thead><tr><th>Jenis</th><th>Habitat</th><th>Ciri</th><th>Contoh</th></tr></thead>
+        <tbody>
+          <tr><td>Xerofit</td><td>Kering (gurun)</td><td>Daun kecil atau berduri, batang tebal penyimpan air, akar panjang, permukaan berlapis lilin</td><td>Kaktus, lidah buaya, kurma</td></tr>
+          <tr><td>Hidrofit</td><td>Air</td><td>Daun lebar dan tipis, <b>tangkai berongga</b> agar mengapung, akar berkembang di air</td><td>Teratai, eceng gondok</td></tr>
+          <tr><td>Higrofit</td><td>Lembap (hutan basah)</td><td>Daun tipis dan lebar dengan banyak celah stomata</td><td>Paku, lumut, keladi</td></tr>
+          <tr><td>Halofit</td><td>Tanah atau air asin</td><td>Akar napas yang tumbuh ke atas</td><td>Bakau</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="kotak beda">
+      <span class="jd">Hidrofit atau higrofit?</span>
+      <p>Jika tumbuhan hidup <b>di air</b> dan tangkai daunnya berongga untuk mengapung, itu <b>hidrofit</b>. Jika ia hanya hidup di tempat <b>lembap</b>, itu higrofit.</p>
+    </div>
+    <h3>Pohon jati menggugurkan daun</h3>
+    <p>Saat musim kemarau, air tanah berkurang. Pohon jati menggugurkan daunnya untuk <b>mengurangi penguapan air</b> agar tidak kekeringan. Setelah hujan datang, daun baru tumbuh kembali.</p>
+  </section>
+
+  <!-- 09 RANTAI -->
+  <section class="bab" id="rantai">
+    <h2><span class="no">09</span> Rantai Makanan</h2>
+    <p><b>Rantai makanan</b> adalah peristiwa makan dan dimakan antara makhluk hidup dengan urutan tertentu. Tanda panah dibaca "dimakan oleh".</p>
+    <ul class="alur" aria-label="Contoh rantai makanan">
+      <li><span>Padi</span></li>
+      <li><span>Tikus</span></li>
+      <li><span>Ular</span></li>
+      <li><span>Elang</span></li>
+    </ul>
+    <div class="tabel">
+      <table>
+        <thead><tr><th>Peran</th><th>Penjelasan</th><th>Pada contoh</th></tr></thead>
+        <tbody>
+          <tr><td>Produsen</td><td>Membuat makanan sendiri lewat fotosintesis (tumbuhan hijau)</td><td>Padi</td></tr>
+          <tr><td>Konsumen I</td><td>Pemakan tumbuhan (herbivora)</td><td>Tikus</td></tr>
+          <tr><td>Konsumen II</td><td>Pemakan konsumen I</td><td>Ular</td></tr>
+          <tr><td>Konsumen III</td><td>Pemakan konsumen II (puncak)</td><td>Elang</td></tr>
+          <tr><td>Pengurai</td><td>Jamur dan bakteri yang menguraikan sisa makhluk mati menjadi zat hara bagi tanah</td><td>Jamur, bakteri</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="kotak ingat">
+      <span class="jd">Cara cepat menghitung konsumen</span>
+      <p>Produsen tidak dihitung sebagai konsumen. Hewan pertama setelah produsen adalah konsumen I, berikutnya konsumen II, dan seterusnya.</p>
+    </div>
+  </section>
+
+  <!-- 10 MATAHARI -->
+  <section class="bab" id="matahari">
+    <h2><span class="no">10</span> Matahari</h2>
+    <div class="ayat">
+      <p class="arti">"Demi siang apabila terang benderang."
+        <span class="rujuk">QS. Al-Lail: 2</span></p>
+    </div>
+    <p>Matahari adalah <b>bintang</b> yang menjadi pusat tata surya. Ia memberi kita cahaya dan panas. Energinya berasal dari reaksi di bagian dalamnya yang mengubah hidrogen menjadi helium.</p>
+    <p>Gas penyusun Matahari yang paling banyak adalah <b>hidrogen dan helium</b>. Menurut NASA, dihitung dari jumlah atomnya, kira-kira 92% hidrogen dan 8% helium; dihitung dari massanya, kira-kira 73% hidrogen dan 25% helium. Unsur lain jumlahnya sangat sedikit.</p>
+    <div class="tabel">
+      <table>
+        <thead><tr><th>Lapisan (dari dalam ke luar)</th><th>Keterangan</th></tr></thead>
+        <tbody>
+          <tr><td>Inti</td><td>Pusat Matahari tempat energi dihasilkan.</td></tr>
+          <tr><td>Zona radiasi dan zona konveksi</td><td>Lapisan dalam yang menghantarkan energi ke luar.</td></tr>
+          <tr><td>Fotosfer</td><td>Permukaan Matahari yang tampak bercahaya.</td></tr>
+          <tr><td>Kromosfer</td><td>Lapisan atmosfer di atas fotosfer.</td></tr>
+          <tr><td>Korona</td><td>Lapisan terluar. Tampak seperti <b>mahkota putih</b> yang mengelilingi Matahari saat terjadi gerhana Matahari total.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="kotak ingat">
+      <span class="jd">Keselamatan</span>
+      <p>Jangan pernah menatap Matahari secara langsung, termasuk saat gerhana, tanpa pelindung mata khusus.</p>
+    </div>
+  </section>
+
+  <!-- 11 PETA AYAT -->
+  <section class="bab" id="ayat">
+    <h2><span class="no">11</span> Peta Ayat dan Ilmu</h2>
+    <p>Setiap bab IPA ini terhubung dengan ayat. Hafalkan bersama maknanya.</p>
+    <div class="tabel">
+      <table>
+        <thead><tr><th>Ayat</th><th>Pelajaran dan bab terkait</th></tr></thead>
+        <tbody>
+          <tr><td>Al-Isra': 1</td><td>Perjalanan jarak jauh dalam waktu singkat: jarak, waktu, dan kecepatan (bab 02).</td></tr>
+          <tr><td>Al-Insan: 2</td><td>Manusia diciptakan dari setetes mani, lalu diberi pendengaran dan penglihatan: tubuh adalah amanah (bab 01, 03, 04).</td></tr>
+          <tr><td>Hud: 6</td><td>Allah menjamin rezeki setiap makhluk (bab 05).</td></tr>
+          <tr><td>'Abasa: 24</td><td>Perintah memperhatikan makanan (bab 05).</td></tr>
+          <tr><td>'Abasa: 25-32</td><td>Hujan, tumbuhan, dan buah-buahan (bab 06, 07).</td></tr>
+          <tr><td>Al-Lail: 2</td><td>Siang yang terang karena Matahari (bab 10).</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- LATIHAN -->
+  <section class="bab" id="latihan">
+    <h2>Latihan Mandiri</h2>
+    <p>Kerjakan dulu tanpa melihat materi. Tulis langkahnya, bukan hanya jawabannya.</p>
+    <ol class="soal">
+      <li>Bagian mata yang berwarna dan mengatur ukuran pupil disebut ….</li>
+      <li>Ketika kita keluar dari ruangan terang ke ruangan redup, ukuran pupil menjadi ….</li>
+      <li>Tuliskan urutan jalannya cahaya dari kornea sampai otak.</li>
+      <li>Sepeda menempuh 36 km dalam 3 jam. Berapa kecepatannya?</li>
+      <li>Mobil berkecepatan 60 km/jam berjalan selama 2 jam. Berapa jarak yang ditempuh?</li>
+      <li>Organ yang membuat sperma pada laki-laki disebut ….</li>
+      <li>Kantung kulit yang melindungi testis disebut ….</li>
+      <li>Keluarnya air mani saat tidur setelah anak berusia 9 tahun hijriah disebut ….</li>
+      <li>Zat gizi yang berfungsi membangun dan memperbaiki tubuh adalah ….</li>
+      <li>Berapa gelas air putih yang dianjurkan diminum setiap hari?</li>
+      <li>Air laut menguap karena panas Matahari. Proses ini disebut ….</li>
+      <li>Tumbuhan di gurun yang daunnya berubah menjadi duri termasuk jenis ….</li>
+      <li>Rumput → belalang → katak → ular. Siapa konsumen III?</li>
+      <li>Lapisan terluar Matahari yang tampak saat gerhana total disebut ….</li>
+      <li>Sebutkan dua contoh makanan sumber karbohidrat.</li>
+    </ol>
+
+    <details>
+      <summary>Lihat kunci jawaban setelah mencoba</summary>
+      <ol>
+        <li>Iris.</li>
+        <li>Membesar, agar lebih banyak cahaya yang masuk.</li>
+        <li>Kornea → pupil → lensa → retina → saraf optik → otak.</li>
+        <li>36 ÷ 3 = 12 km/jam.</li>
+        <li>60 × 2 = 120 km.</li>
+        <li>Testis (buah zakar).</li>
+        <li>Skrotum (kantung zakar).</li>
+        <li>Ihtilam (mimpi basah), salah satu tanda baligh. Tanda lainnya adalah genap 15 tahun hijriah.</li>
+        <li>Protein.</li>
+        <li>8 gelas (kira-kira 2 liter).</li>
+        <li>Evaporasi.</li>
+        <li>Xerofit (contoh: kaktus).</li>
+        <li>Ular (rumput produsen, belalang konsumen I, katak konsumen II, ular konsumen III).</li>
+        <li>Korona.</li>
+        <li>Dua dari: nasi, jagung, ubi, singkong, roti.</li>
+      </ol>
+    </details>
+  </section>
+
+  <!-- CEK BELAJAR -->
+  <section class="bab" id="cek-belajar">
+    <h2>Cek Kesiapan Belajar</h2>
+    <p>Centang materi yang sudah kamu kuasai. Bagian yang belum tercentang adalah yang perlu diulang.</p>
+    <div class="hitung">
+      <span>Materi dikuasai <strong id="cek-jumlah">0 dari 10</strong></span>
+      <span class="batang" aria-hidden="true"><i id="cek-batang"></i></span>
+    </div>
+    <ul class="cek">
+      <li><label><input type="checkbox"> Bagian mata, fungsinya, dan jalannya cahaya</label></li>
+      <li><label><input type="checkbox"> Kecepatan, jarak, dan waktu</label></li>
+      <li><label><input type="checkbox"> Organ reproduksi laki-laki dan fungsinya</label></li>
+      <li><label><input type="checkbox"> Pubertas, tanda baligh, dan cara menjaga diri</label></li>
+      <li><label><input type="checkbox"> Zat gizi, gizi seimbang, dan akibat kekurangannya</label></li>
+      <li><label><input type="checkbox"> Buah dalam surah 'Abasa dan kurma 'ajwah</label></li>
+      <li><label><input type="checkbox"> Siklus air dan kandungan air hujan</label></li>
+      <li><label><input type="checkbox"> Xerofit, hidrofit, higrofit, halofit</label></li>
+      <li><label><input type="checkbox"> Rantai makanan, konsumen, dan pengurai</label></li>
+      <li><label><input type="checkbox"> Matahari dan lapisannya</label></li>
+    </ul>
+
+    <div class="kotak ingat">
+      <span class="jd">Catatan untuk pendamping belajar</span>
+      <p>Ajak ananda menyebutkan contoh dari rumah: gizi di piring makan, hujan, tumbuhan di sekitar. Bagian tentang tubuh laki-laki dan masa baligh disampaikan dengan bahasa sederhana dan sopan. Ayah atau ustadz dapat menambahkan adab dan pembahasan fikih yang sesuai dengan jenjang ananda, misalnya tata cara mandi wajib. Rincian tanda baligh di sini mengikuti kitab Safinatun Najah; sebagian ulama lain menambahkan tumbuhnya rambut kemaluan sebagai tanda.</p>
+      <p>Bertaqwalah kepada Allah dan mohonlah kemudahan kepada-Nya.</p>
+    </div>
+  </section>
+
+  <section class="bab rujukan" id="rujukan">
+    <h2>Rujukan</h2>
+    <ul>
+      <li><a href="https://www.msdmanuals.com/id/home/gangguan-mata/biologi-mata/struktur-dan-fungsi-mata">Struktur dan fungsi mata, MSD Manual</a></li>
+      <li><a href="https://www.msdmanuals.com/id/home/masalah-kesehatan-pria/biologi-sistem-reproduksi-pria/struktur-sistem-reproduksi-pria">Struktur sistem reproduksi pria, MSD Manual</a> dan <a href="https://www.msdmanuals.com/id/home/fakta-singkat-masalah-kesehatan-pria/biologi-sistem-reproduksi-pria/pubertas-pada-anak-laki-laki">Pubertas pada anak laki-laki, MSD Manual</a></li>
+      <li><a href="https://nu.or.id/syariah/tiga-tanda-seorang-anak-dikatakan-baligh-ZOGmU">Tanda-tanda baligh, NU Online</a> dan <a href="https://hadeethenc.com/id/browse/hadith/58148">Hadits "diangkat pena dari tiga golongan", Hadeeth Encyclopedia</a></li>
+      <li><a href="https://www.orami.co.id/magazine/ayat-tentang-penciptaan-manusia">Ayat tentang penciptaan manusia, Orami</a> dan <a href="https://www.popmama.com/kid/4-5-years-old/cara-mengajarkan-anak-sentuhan-aman-dan-tidak-aman-dengan-lembut-00-8zdst-yw5nnf/amp">Mengajarkan sentuhan aman dan tidak aman, Popmama</a></li>
+      <li><a href="https://kemkes.go.id/id/masyarakat-dituntut-paham-gizi-seimbang">Pedoman gizi seimbang dan "Isi Piringku", Kementerian Kesehatan RI</a></li>
+      <li><a href="https://imagine.gsfc.nasa.gov/science/objects/sun1.html">The Sun, NASA</a></li>
+      <li><a href="https://www.sciencefocus.com/planet-earth/why-does-thunderstorm-rain-contain-more-nitrogen-than-ordinary-rain/">Nitrogen dalam air hujan, BBC Science Focus</a></li>
+      <li><a href="https://www.antaranews.com/berita/4762001/apa-itu-tumbuhan-xerofit-ini-pengertian-ciri-ciri-dan-contohnya">Tumbuhan xerofit, ANTARA</a></li>
+      <li><a href="https://sunnah.com/bukhari:5769">Shahih Bukhari no. 5769</a> dan <a href="https://sunnah.com/muslim:2047b">Shahih Muslim no. 2047</a> (kurma 'ajwah)</li>
+      <li><a href="https://tafsiralquran.id/tafsir-surah-abasa-ayat-27-31/">Tafsir surah 'Abasa ayat 27-31</a></li>
+      <li><a href="https://tafsirq.com/11-hud/ayat-6">Tafsir Hud ayat 6</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <p>Materi ini disusun sebagai rangkuman belajar berdasarkan cakupan soal UAS IPA Qonuni 3 Ikhwan Semester Ganjil 2026.</p>
+  <b>ERWINNOV</b>
+  Belajar · Bertumbuh · Berkarya
+</footer>
+
+<script>
+(function () {
+  // Pupil interaktif
+  var slider = document.getElementById('cahaya');
+  var pupil = document.getElementById('pupil');
+  var hasil = document.getElementById('hasil-cahaya');
+  function aturPupil() {
+    var v = Number(slider.value);               // 0 = redup, 100 = terang
+    var r = 42 - (v / 100) * 30;                // 42 (besar) sampai 12 (kecil)
+    pupil.setAttribute('r', r.toFixed(1));
+    if (v < 35) hasil.textContent = 'Redup: pupil membesar agar lebih banyak cahaya masuk.';
+    else if (v > 65) hasil.textContent = 'Terang: pupil mengecil agar cahaya tidak terlalu banyak masuk.';
+    else hasil.textContent = 'Cahaya sedang: pupil berukuran sedang.';
+  }
+  if (slider && pupil && hasil) {
+    slider.addEventListener('input', aturPupil);
+    aturPupil();
+  }
+
+  // Cek kesiapan belajar
+  var kotak = document.querySelectorAll('.cek input[type="checkbox"]');
+  var jumlah = document.getElementById('cek-jumlah');
+  var batang = document.getElementById('cek-batang');
+  var kunci = 'ipa-q3-ikhwan-cek-belajar';
+  function perbarui() {
+    var n = 0;
+    for (var i = 0; i < kotak.length; i++) if (kotak[i].checked) n++;
+    jumlah.textContent = n + ' dari ' + kotak.length;
+    batang.style.width = (kotak.length ? (n / kotak.length) * 100 : 0) + '%';
+  }
+  function simpan() {
+    try {
+      var data = [];
+      for (var i = 0; i < kotak.length; i++) data.push(kotak[i].checked);
+      localStorage.setItem(kunci, JSON.stringify(data));
+    } catch (e) {}
+  }
+  function muat() {
+    try {
+      var data = JSON.parse(localStorage.getItem(kunci) || '[]');
+      for (var i = 0; i < kotak.length; i++) kotak[i].checked = !!data[i];
+    } catch (e) {}
+  }
+  for (var i = 0; i < kotak.length; i++) {
+    kotak[i].addEventListener('change', function () { simpan(); perbarui(); });
+  }
+  muat();
+  perbarui();
+})();
+</script>
+</body>
+</html>
