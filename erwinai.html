@@ -1,0 +1,431 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#173f75">
+<title>Erwin AI - Educational Assistant</title>
+
+<style>
+:root {
+  --blue: #2457a7;
+  --dark: #173f75;
+  --light: #f3f7fd;
+  --text: #243247;
+  --muted: #718096;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  background: var(--light);
+  color: var(--text);
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background: white;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 13px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.logo {
+  width: 43px;
+  height: 43px;
+  background: var(--blue);
+  color: white;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 23px;
+}
+
+.brand h1 {
+  font-size: 18px;
+  margin: 0;
+  color: var(--dark);
+}
+
+.brand small {
+  color: var(--muted);
+}
+
+button { cursor: pointer; }
+
+.new-chat {
+  border: 1px solid #dce4ef;
+  background: white;
+  border-radius: 9px;
+  padding: 9px 12px;
+  color: var(--blue);
+  font-weight: 600;
+}
+
+main {
+  width: 100%;
+  max-width: 850px;
+  margin: auto;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 18px;
+}
+
+#chat {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px 2px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.welcome {
+  text-align: center;
+  margin: auto 0;
+  padding: 25px 5px;
+}
+
+.welcome-icon {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.welcome h2 {
+  color: var(--dark);
+  font-size: 25px;
+  margin: 8px 0;
+}
+
+.welcome p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.suggestions {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.suggestion {
+  background: white;
+  border: 1px solid #dce5f0;
+  border-radius: 12px;
+  padding: 13px;
+  text-align: left;
+  color: var(--dark);
+  font-size: 13px;
+}
+
+.message {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.message.user { justify-content: flex-end; }
+
+.avatar {
+  width: 33px;
+  height: 33px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: #dceaff;
+  display: grid;
+  place-items: center;
+}
+
+.bubble {
+  max-width: 85%;
+  padding: 13px 16px;
+  border-radius: 15px;
+  background: white;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  box-shadow: 0 2px 8px #173f750b;
+}
+
+.user .bubble {
+  background: var(--blue);
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+
+.assistant .bubble {
+  border: 1px solid #e4eaf2;
+  border-bottom-left-radius: 4px;
+}
+
+.typing {
+  color: var(--muted);
+  font-size: 13px;
+  padding: 10px;
+}
+
+.composer {
+  background: white;
+  border: 1px solid #dce5f0;
+  border-radius: 16px;
+  padding: 10px;
+  box-shadow: 0 5px 20px #173f750b;
+}
+
+#prompt {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  resize: none;
+  font: inherit;
+  font-size: 15px;
+  padding: 8px;
+  min-height: 45px;
+  max-height: 130px;
+}
+
+.composer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px;
+}
+
+.composer-bottom small {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+#send {
+  background: var(--blue);
+  color: white;
+  border: 0;
+  border-radius: 10px;
+  width: 40px;
+  height: 38px;
+  font-size: 20px;
+}
+
+#send:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+@media(max-width: 500px) {
+  main { padding: 12px; }
+  .welcome h2 { font-size: 21px; }
+  .suggestions { grid-template-columns: 1fr 1fr; }
+  .bubble { max-width: 90%; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">
+    <div class="logo">✦</div>
+    <div>
+      <h1>Erwin AI</h1>
+      <small>Educational Assistant</small>
+    </div>
+  </div>
+  <button class="new-chat" id="newChat">+ Chat Baru</button>
+</header>
+
+<main>
+  <section id="chat">
+    <div class="welcome" id="welcome">
+      <div class="welcome-icon">🎓</div>
+      <h2>Selamat datang di Erwin AI</h2>
+      <p>
+        Teman belajar, ruang bertanya, dan mitra berpikir.
+        Apa yang ingin kamu pelajari hari ini?
+      </p>
+
+      <div class="suggestions">
+        <button class="suggestion">📖 Jelaskan makna menuntut ilmu dalam Islam</button>
+        <button class="suggestion">🌍 Bagaimana sejarah peradaban Islam?</button>
+        <button class="suggestion">🧮 Bantu saya memahami matematika</button>
+        <button class="suggestion">🔬 Jelaskan bagaimana alam semesta bekerja</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="composer">
+    <textarea id="prompt"
+      placeholder="Tulis pertanyaanmu di sini..."
+      rows="2"></textarea>
+    <div class="composer-bottom">
+      <small>Erwin AI dapat membuat kesalahan. Periksa informasi penting.</small>
+      <button id="send" aria-label="Kirim pertanyaan">↑</button>
+    </div>
+  </div>
+</main>
+
+<footer>
+  Erwin AI · Educational Assistant · erwinnov.web.id
+</footer>
+
+<script>
+const API_URL =
+  "https://erwin-ai-api.erwinnov.workers.dev";
+
+const chat = document.getElementById("chat");
+const promptBox = document.getElementById("prompt");
+const sendButton = document.getElementById("send");
+const welcome = document.getElementById("welcome");
+
+let messages = [];
+let busy = false;
+
+function addMessage(role, content) {
+  if (welcome) welcome.remove();
+
+  const wrapper = document.createElement("div");
+  wrapper.className = "message " + role;
+
+  if (role === "assistant") {
+    const avatar = document.createElement("div");
+    avatar.className = "avatar";
+    avatar.textContent = "✦";
+    wrapper.appendChild(avatar);
+  }
+
+  const bubble = document.createElement("div");
+  bubble.className = "bubble";
+  bubble.textContent = content;
+
+  wrapper.appendChild(bubble);
+
+  chat.appendChild(wrapper);
+  chat.scrollTop = chat.scrollHeight;
+}
+
+function showTyping() {
+  const el = document.createElement("div");
+  el.className = "typing";
+  el.id = "typing";
+  el.textContent = "✦ Erwin AI sedang berpikir...";
+  chat.appendChild(el);
+  chat.scrollTop = chat.scrollHeight;
+}
+
+async function sendMessage(text) {
+  if (busy || !text.trim()) return;
+
+  busy = true;
+  sendButton.disabled = true;
+
+  addMessage("user", text);
+  messages.push({ role: "user", content: text });
+
+  // Simpan maksimal 20 pesan untuk konteks percakapan.
+  messages = messages.slice(-20);
+
+  promptBox.value = "";
+  showTyping();
+
+  try {
+    const response = await fetch(API_URL, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({
+        messages: messages
+      })
+    });
+
+    const data = await response.json();
+
+    if (!response.ok) {
+      throw new Error(data.error || "Permintaan gagal.");
+    }
+
+    if (!data.answer) {
+      throw new Error("Jawaban AI kosong.");
+    }
+
+    messages.push({
+      role: "assistant",
+      content: data.answer
+    });
+
+    messages = messages.slice(-20);
+
+    addMessage("assistant", data.answer);
+
+  } catch (error) {
+    addMessage(
+      "assistant",
+      "Maaf, terjadi kendala: " + error.message +
+      "\nSilakan coba kembali."
+    );
+  } finally {
+    document.getElementById("typing")?.remove();
+    busy = false;
+    sendButton.disabled = false;
+    promptBox.focus();
+  }
+}
+
+sendButton.addEventListener("click", () => {
+  sendMessage(promptBox.value);
+});
+
+promptBox.addEventListener("keydown", (e) => {
+  if (e.key === "Enter" && !e.shiftKey) {
+    e.preventDefault();
+    sendMessage(promptBox.value);
+  }
+});
+
+document.querySelectorAll(".suggestion").forEach(button => {
+  button.addEventListener("click", () => {
+    sendMessage(button.textContent.replace(/^.*? /, ""));
+  });
+});
+
+document.getElementById("newChat").addEventListener("click", () => {
+  if (busy) return;
+
+  messages = [];
+  chat.innerHTML = `
+    <div class="welcome" id="welcome">
+      <div class="welcome-icon">🎓</div>
+      <h2>Selamat datang di Erwin AI</h2>
+      <p>Teman belajar, ruang bertanya, dan mitra berpikir.
+      Apa yang ingin kamu pelajari hari ini?</p>
+    </div>
+  `;
+  promptBox.value = "";
+});
+</script>
+
+</body>
+  </html>
+  
