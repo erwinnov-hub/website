@@ -240,6 +240,48 @@ footer {
   .suggestions { grid-template-columns: 1fr 1fr; }
   .bubble { max-width: 90%; }
 }
+  
+/* Balon chat penanya lebih ramping */
+.message.user {
+  max-width: 80%;
+  width: fit-content;
+  margin-left: auto;
+}
+
+.message.user .bubble {
+  padding: 9px 14px;
+  line-height: 1.5;
+  font-size: 14px;
+  border-radius: 15px;
+}
+
+/* Jarak paragraf jawaban lebih rapat */
+.message.assistant .bubble p {
+  margin-top: 5px;
+  margin-bottom: 5px;
+  line-height: 1.65;
+}
+
+/* Heading tidak terlalu renggang */
+.message.assistant .bubble h1,
+.message.assistant .bubble h2,
+.message.assistant .bubble h3 {
+  margin-top: 13px;
+  margin-bottom: 6px;
+}
+
+/* Jarak daftar lebih nyaman */
+.message.assistant .bubble ul,
+.message.assistant .bubble ol {
+  margin-top: 5px;
+  margin-bottom: 7px;
+  line-height: 1.6;
+}
+
+.message.assistant .bubble li {
+  margin: 2px 0;
+  }
+  
 </style>
 </head>
 
