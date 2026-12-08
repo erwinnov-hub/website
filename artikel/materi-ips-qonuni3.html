@@ -1,0 +1,347 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Murofaqot IPS Qonuni 3</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: pita hijau tua ala kop Kuttab Al-Fatih; tab Rangkuman (16 materi), Latihan, Isian & Esai */
+:root{
+  --bg:#f1f5f0; --surface:#ffffff; --ink:#0d1f15; --muted:#53665a; --line:#d3ddd4;
+  --accent:#1b6a43; --accent-soft:#dfeee4; --band:#0b170f; --band-ink:#eaf3ec; --gold:#a8690b; --gold-soft:#f6ead2;
+  --good:#1a7f48; --good-soft:#d9f0e2; --bad:#b53a2b; --bad-soft:#f8e0dc;
+  --f-display:'Bricolage Grotesque','Inter',system-ui,sans-serif; --f-body:'Inter',system-ui,sans-serif; --f-ar:'Amiri','Traditional Arabic',serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#08120c; --surface:#101e15; --ink:#e5eee7; --muted:#92a69a; --line:#223428;
+  --accent:#5fcf92; --accent-soft:#15301f; --band:#050d08; --band-ink:#eaf3ec; --gold:#e3b560; --gold-soft:#2c2412;
+  --good:#5fcf92; --good-soft:#12301f; --bad:#f08a7c; --bad-soft:#341a16; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#08120c; --surface:#101e15; --ink:#e5eee7; --muted:#92a69a; --line:#223428;
+  --accent:#5fcf92; --accent-soft:#15301f; --band:#050d08; --band-ink:#eaf3ec; --gold:#e3b560; --gold-soft:#2c2412;
+  --good:#5fcf92; --good-soft:#12301f; --bad:#f08a7c; --bad-soft:#341a16; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 var(--f-body)}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-display);line-height:1.25;text-wrap:balance;margin:0}
+a{color:var(--accent)}
+button,select{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+.hero{background:var(--band);color:var(--band-ink);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2rem);padding-bottom:3.2rem;clip-path:polygon(0 0,100% 0,100% calc(100% - 28px),calc(100% - 70px) 100%,0 100%)}
+.eyebrow{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#9fd9b6;margin:0 0 .6rem}
+.hero h1{font-size:clamp(2rem,6.5vw,3.2rem);font-weight:700}
+.hero p{margin:.8rem 0 0;max-width:56ch;color:#c4d8ca}
+.hero .ar{font-family:var(--f-ar);font-size:1.6rem;direction:rtl;margin-top:1.2rem;color:#e9d9a8;line-height:1.9}
+.meta{display:flex;flex-wrap:wrap;gap:.4rem .6rem;margin-top:1.1rem;padding:0;list-style:none;font-size:.85rem}
+.meta li{border:1px solid #2a4433;border-radius:99px;padding:.15rem .75rem;color:#cfe3d5}
+
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--band)}
+.tabs .wrap{display:flex;gap:.25rem;overflow-x:auto;scrollbar-width:none}
+.tab{background:none;border:0;border-bottom:3px solid transparent;padding:.85rem .9rem .7rem;font-weight:600;color:var(--muted);white-space:nowrap}
+.tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+.theme{margin-left:auto;align-self:center;border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:.25rem .6rem;font-size:.8rem;color:var(--muted)}
+
+main{padding-block:1.6rem 4rem}
+.view[hidden]{display:none}
+.lead{color:var(--muted);margin:0 0 1.2rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1rem 1.1rem;min-width:0}
+.mat{margin-top:1.1rem}
+.mat h2{font-size:1.3rem;display:flex;gap:.7rem;align-items:baseline}
+.mat h2 .no{flex:none;font-size:.9rem;color:var(--accent);font-variant-numeric:tabular-nums;border:1px solid var(--accent);border-radius:6px;padding:0 .45rem}
+.mat .card{margin-top:.6rem}
+ul.pts{margin:.4rem 0;padding-left:1.2rem}
+ul.pts li{margin:.3rem 0}
+.dalil{margin:.9rem 0;padding:.8rem 1rem;background:var(--accent-soft);border-radius:8px;min-width:0}
+.dalil .ar{font-family:var(--f-ar);font-size:1.45rem;line-height:2;direction:rtl;text-align:right;margin:0}
+.dalil .tr{margin:.3rem 0 0;font-size:.92rem}
+.dalil .src{display:block;margin-top:.3rem;font-size:.78rem;color:var(--muted)}
+.note{border-left:3px solid var(--gold);background:var(--gold-soft);padding:.6rem .9rem;border-radius:0 8px 8px 0;font-size:.92rem;margin:1rem 0 .2rem}
+.map{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:.5rem;margin:.5rem 0 0}
+.map button{display:flex;gap:.6rem;align-items:baseline;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem;font-size:.9rem}
+.map button:hover{border-color:var(--accent)}
+.map b{color:var(--accent);font-variant-numeric:tabular-nums;min-width:1.4rem}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--bg);margin:.8rem 0}
+table{border-collapse:collapse;width:100%;min-width:600px;font-size:.92rem;background:var(--surface)}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-bottom:1px solid var(--line)}
+th{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:var(--bg)}
+tr:last-child td{border-bottom:0}
+td.ar{font-family:var(--f-ar);font-size:1.5rem;direction:rtl;text-align:right;white-space:nowrap;line-height:1.5}
+.ex{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:.7rem;margin:.6rem 0}
+.ex>div{background:var(--bg);border-radius:8px;padding:.6rem .8rem}
+
+.bar{position:sticky;top:calc(env(safe-area-inset-top,0px) + 47px);z-index:4;background:var(--bg);padding:.6rem 0;display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+.bar select{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:.4rem .6rem;font-size:.88rem;max-width:100%;min-width:0}
+.ghost{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:.4rem .9rem;font-size:.88rem}
+.score{margin-left:auto;font-variant-numeric:tabular-nums;font-weight:600}
+.prog{height:6px;background:var(--line);border-radius:3px;flex-basis:100%;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--accent);transition:width .25s}
+.q{margin:.8rem 0}
+.q .n{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.q p.t{margin:.2rem 0 .7rem;font-weight:500}
+.opts{display:grid;gap:.45rem}
+.opt{display:flex;gap:.6rem;align-items:flex-start;text-align:left;width:100%;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:.55rem .7rem}
+.opt:hover:not([disabled]){border-color:var(--accent)}
+.opt b{flex:none;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;font-size:.78rem}
+.opt span{min-width:0}
+.opt.ok{background:var(--good-soft);border-color:var(--good)}
+.opt.no{background:var(--bad-soft);border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.exp{margin-top:.7rem;font-size:.9rem;padding:.6rem .8rem;border-radius:8px;background:var(--accent-soft)}
+.fc{margin:.7rem 0}
+.fc .t{margin:0 0 .5rem;font-weight:500}
+.rv{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:.4rem .9rem;font-size:.88rem;font-weight:600}
+.ans{margin-top:.6rem;padding:.6rem .8rem;border-radius:8px;background:var(--accent-soft);font-size:.92rem}
+.ans b.k{color:var(--accent)}
+.result{margin:1.2rem 0;padding:1rem 1.1rem;border-radius:10px;background:var(--accent-soft);font-weight:600}
+h2.sec{font-size:1.4rem;margin:1.8rem 0 .4rem}
+footer{font-size:.84rem;color:var(--muted);border-top:1px solid var(--line);padding-top:1rem;margin-top:2.5rem}
+footer li{margin:.2rem 0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">UAS Ganjil 2026 · Kuttab Al-Fatih</p>
+    <h1>Murofaqot IPS<br>Qonuni Ikhwan 3</h1>
+    <p>Rangkuman 16 materi UAS beserta dalilnya, dan latihan soal baru untuk belajar.</p>
+    <div class="ar" lang="ar">اللَّهُمَّ آتِ نَفْسِي تَقْوَاهَا وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا</div>
+    <ul class="meta"><li>16 materi</li><li>41 pilihan ganda latihan</li><li>9 isian</li><li>4 esai</li></ul>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Bagian halaman"><div class="wrap" role="tablist">
+  <button class="tab" role="tab" data-v="rangkuman">Rangkuman</button>
+  <button class="tab" role="tab" data-v="latihan">Latihan</button>
+  <button class="tab" role="tab" data-v="esai">Isian &amp; Esai</button>
+  <button class="theme" id="themeBtn" type="button" aria-label="Ganti tema">Tema</button>
+</div></nav>
+
+<main class="wrap">
+<section class="view" id="v-rangkuman">
+  <p class="lead">Pilih materi untuk langsung menuju ringkasannya.</p>
+  <div class="map" id="map"></div>
+  <div id="mats"></div>
+  <footer>
+    <b>Sumber rujukan</b>
+    <ul>
+      <li>NU Online, <a href="https://nu.or.id/tafsir/tafsir-surat-ali-imran-ayat-8-memohon-keteguhan-hati-dalam-iman-AcvR2" target="_blank" rel="noopener">Tafsir Surat Ali Imran Ayat 8</a></li>
+      <li>HadeethEnc, <a href="https://hadeethenc.com/id/browse/hadith/10862" target="_blank" rel="noopener">Hadits pembelahan dada Nabi ﷺ (HR. Muslim dari Anas)</a></li>
+      <li>Tafsir Ibnu Katsir, <a href="https://quran.ksu.edu.sa/tafseer/ibn-katheer/sura49-aya6.html" target="_blank" rel="noopener">QS. Al-Hujurat: 6</a></li>
+      <li>Muslim Heritage, <a href="https://muslimheritage.com/food-production-and-food-security-management/" target="_blank" rel="noopener">Food Production and Food Security Management in Muslim Civilization</a></li>
+      <li>NU Online, <a href="https://www.nu.or.id/jatim/strategi-jihad-di-era-digital-rFLrw" target="_blank" rel="noopener">Strategi jihad di era digital</a> (hoaks dan etika bermedia)</li>
+      <li>HadeethEnc, <a href="https://hadeethenc.com/id/browse/hadith/5502" target="_blank" rel="noopener">Hadits Bukhari no. 6389</a> (doa yang paling sering dibaca Nabi ﷺ)</li>
+      <li>Hadits lain (Muslim, Bukhari, Tirmidzi) dan nomor ayat ditulis dari kitab induknya.</li>
+    </ul>
+    <p>Ringkasan ini disusun dari daftar materi, bukan dari modul kelas. Bila ada doa, definisi, atau contoh khusus dari ustadz, ikuti yang diajarkan di kelas.</p>
+  </footer>
+</section>
+
+<section class="view" id="v-latihan" hidden>
+  <p class="lead">Semua soal di sini baru dan bukan soal ujian. Pilih materi tertentu atau kerjakan semuanya.</p>
+  <div class="bar">
+    <select id="flt" aria-label="Pilih materi"></select>
+    <button class="ghost" id="shuf" type="button">Acak urutan</button>
+    <span class="score" id="score">0 / 0</span>
+    <div class="prog"><i id="prog"></i></div>
+  </div>
+  <div id="quiz"></div>
+  <div id="result"></div>
+  <button class="ghost" id="reset" type="button">Ulangi</button>
+</section>
+
+<section class="view" id="v-esai" hidden>
+  <p class="lead">Jawab dulu di buku atau dalam hati, lalu buka jawabannya.</p>
+  <h2 class="sec" style="margin-top:.5rem">Isian</h2>
+  <div id="isian"></div>
+  <h2 class="sec">Esai</h2>
+  <div id="essay"></div>
+</section>
+</main>
+
+<script>
+const T=["Doa memohon kesucian jiwa","Adab mencari ilmu","Pembelahan dada Rasulullah ﷺ","Asmaul Husna: Ash-Shamad","Syukur dan amal pemakmur bumi","Menanamkan rasa takut kepada Allah","Menerima nasihat dari siapa pun","Al-Qur'an sebagai Adz-Dzikra","Mengenal media musuh dan bahayanya","Tabayyun","Kemuliaan Al-Qur'an","Asmaul Husna: Al-Hayyu, Al-Qayyum, Al-Mumit, Al-Muhyi, Ar-Razzaq","Ketahanan pangan dalam peradaban Islam","Doa ketika bersedih","Asmaul Husna: Al-Ghaniy dan Al-Qahhar","QS. Ali Imran ayat 8"];
+const D=(ar,tr,src)=>({ar,tr,src});
+const M=[
+{p:["Doa ini diajarkan Nabi ﷺ dan diriwayatkan Zaid bin Arqam (HR. Muslim).","<b>Taqwaha</b> = ketakwaannya. <b>Zakkaha</b> = sucikanlah ia. <b>Waliyyuha wa mawlaha</b> = Pelindung dan Penolongnya.","Pelajaran: jiwa tidak mampu menyucikan dirinya sendiri. Yang menyucikan adalah Allah, maka kita memintanya dalam doa dan berusaha dengan taat.","Allah berjanji: sungguh beruntung orang yang menyucikan jiwanya, dan merugi orang yang mengotorinya (QS. Asy-Syams: 9-10)."],
+ d:[D("اللَّهُمَّ آتِ نَفْسِي تَقْوَاهَا ، وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا ، أَنْتَ وَلِيُّهَا وَمَوْلاَهَا","“Ya Allah, berikanlah ketakwaan pada jiwaku dan sucikanlah ia. Engkau sebaik-baik yang menyucikannya, Engkaulah Pelindung dan Penolongnya.”","HR. Muslim"),
+    D("قَدْ أَفْلَحَ مَنْ زَكَّاهَا وَقَدْ خَابَ مَنْ دَسَّاهَا","“Sungguh beruntung orang yang menyucikannya (jiwa), dan sungguh rugi orang yang mengotorinya.”","QS. Asy-Syams: 9-10")]},
+{p:["Langkah pertama menuntut ilmu adalah <b>taubat dan menyucikan jiwa</b>, sebelum menambah hafalan dan buku.","Imam Asy-Syafi’i mengadu kepada gurunya, Waki’ bin al-Jarrah, tentang hafalannya. Gurunya menasihati agar ia meninggalkan maksiat, karena ilmu adalah cahaya dan cahaya Allah tidak diberikan kepada pelaku maksiat.","Adab lain: niat ikhlas karena Allah, memuliakan guru, mendengarkan dengan tenang, sabar, dan mengamalkan ilmu."],
+ d:[D("و أخبرني بأن العلم نور * و نور الله لا يهدي للعاصي","“Ia memberitahuku bahwa ilmu itu cahaya, dan cahaya Allah tidak diberikan kepada pelaku maksiat.”","Syair Imam Asy-Syafi’i")]},
+{p:["Terjadi ketika Rasulullah ﷺ masih kecil, tinggal di perkampungan Bani Sa’d bersama ibu susunya, Halimah As-Sa’diyyah. Riwayat sirah menyebut usia sekitar <b>4 tahun</b>.","Hadits Anas (HR. Muslim): Jibril membaringkan beliau, membelah dada, mengeluarkan hati, lalu mengeluarkan segumpal darah dan berkata, “Ini bagian setan darimu.” Hati dicuci dengan air zamzam dalam bejana emas, lalu dikembalikan.","Anak-anak yang bermain bersama beliau berlari melapor kepada Halimah. Anas berkata ia pernah melihat bekas jahitan di dada beliau.","<b>Hikmah:</b> persiapan dan penjagaan Allah, membersihkan hati beliau dari sumber kerusakan, sebelum diangkat menjadi nabi dan menerima wahyu.","Riwayat lain menyebut peristiwa serupa terjadi di waktu lain, misalnya menjelang Isra’ Mi’raj."],d:[]},
+{p:["<b>Ash-Shamad</b>: Penguasa Yang Mahasempurna, tempat semua makhluk bergantung dalam setiap kebutuhan, sedangkan Dia tidak bergantung kepada siapa pun.","Disebut dalam QS. Al-Ikhlas ayat 2.","Buah iman: meminta hanya kepada Allah, tidak menggantungkan hati pada jabatan, harta, atau manusia, tetapi tetap berusaha."],
+ d:[D("قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ","“Katakanlah, Dialah Allah Yang Maha Esa. Allah tempat meminta segala sesuatu.”","QS. Al-Ikhlas: 1-2")]},
+{p:["Syukur itu tiga lapis: hati mengakui nikmat dari Allah, lisan memuji, dan <b>anggota badan beramal</b>.","Allah menciptakan manusia dari bumi dan menjadikan mereka pemakmur di dalamnya (QS. Hud: 61). Jadi nikmat bumi disyukuri dengan merawat dan memakmurkannya.","Syukur menambah nikmat (QS. Ibrahim: 7). Keluarga Dawud diperintah, “Beramallah dengan bersyukur” (QS. Saba’: 13).","Contoh amal pemakmur bumi: menanam pohon, bertani, menjaga kebersihan, menghemat air, tidak merusak lingkungan, bekerja halal, dan berbagi hasilnya.","Menanam itu berpahala. Selama tanaman dimakan manusia, burung, atau hewan, penanamnya mendapat sedekah."],
+ d:[D("هُوَ أَنْشَأَكُمْ مِنَ الْأَرْضِ وَاسْتَعْمَرَكُمْ فِيهَا","“Dia menciptakan kamu dari bumi dan menjadikan kamu pemakmurnya.”","QS. Hud: 61"),
+    D("مَا مِنْ مُسْلِمٍ يَغْرِسُ غَرْسًا أَوْ يَزْرَعُ زَرْعًا فَيَأْكُلُ مِنْهُ طَيْرٌ أَوْ إِنْسَانٌ أَوْ بَهِيمَةٌ إِلَّا كَانَ لَهُ بِهِ صَدَقَةٌ","“Tidaklah seorang muslim menanam tanaman, lalu dimakan burung, manusia, atau hewan, kecuali itu menjadi sedekah baginya.”","HR. Al-Bukhari dan Muslim, dari Anas")]},
+{p:["<b>Khasyyah</b> adalah takut yang lahir dari mengenal keagungan Allah, dan membuat orang taat, bukan lari dari-Nya.","Yang paling takut kepada Allah adalah orang yang berilmu (QS. Fathir: 28).","Takut kepada Allah harus <b>sama di tempat ramai dan sepi</b>. Allah melihat (QS. Al-‘Alaq: 14). Jangan hanya tertib di depan guru atau orang tertentu.","Takut kepada Allah lebih besar daripada takut kepada manusia (QS. Ali Imran: 175). Contohnya pemuda yang menolak ajakan maksiat sambil berkata, “Aku takut kepada Allah” (HR. Bukhari dan Muslim, tujuh golongan di bawah naungan Allah).","<b>Cara menanamkannya:</b> mengenal Asmaul Husna, mengingat kematian dan akhirat, membaca dan merenungi Al-Qur'an, menjauhi maksiat saat sendirian, serta bergaul dengan orang saleh."],
+ d:[D("إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ","“Yang takut kepada Allah di antara hamba-hamba-Nya hanyalah para ulama (orang berilmu).”","QS. Fathir: 28"),
+    D("اتَّقِ اللَّهَ حَيْثُمَا كُنْتَ","“Bertakwalah kepada Allah di mana pun engkau berada.”","HR. At-Tirmidzi (Arbain an-Nawawi no. 18)")]},
+{p:["Agama adalah nasihat. Menerima nasihat adalah tanda hati yang hidup.","Rasulullah ﷺ menerima usulan Al-Khubab bin al-Mundzir pada perang Badar dan saran Salman Al-Farisi pada perang Ahzab. Beliau menerima dari sahabat yang bukan paling tua atau paling terpandang.","Kebenaran dinilai dari isinya, bukan dari umur, pangkat, atau suka-tidak sukanya kita kepada penyampainya.","Menolak nasihat karena gengsi adalah ciri <b>kibr</b> (sombong): menolak kebenaran dan meremehkan orang lain.","Adab menerima: dengarkan sampai selesai, ucapkan terima kasih, periksa isinya, perbaiki diri. Adab memberi: lembut, jelas, tidak mempermalukan."],
+ d:[D("الدِّينُ النَّصِيحَةُ","“Agama itu nasihat.”","HR. Muslim, dari Tamim ad-Dari"),
+    D("الْكِبْرُ بَطَرُ الْحَقِّ وَغَمْطُ النَّاسِ","“Sombong adalah menolak kebenaran dan meremehkan manusia.”","HR. Muslim, dari Ibnu Mas’ud")]},
+{p:["<b>Adz-Dzikra</b> = pengingat. Al-Qur'an menjadi pengingat bagi manusia yang pelupa dan lalai. Allah sendiri yang menjaganya (QS. Al-Hijr: 9).","Manusia perlu diingatkan meski sudah tahu benar dan salah, karena lupa, hawa nafsu, godaan setan, dan hati yang berbolak-balik. Nabi Adam pun pernah lupa (QS. Thaha: 115).","Kisah umat terdahulu adalah pengingat. Yang diambil adalah <b>ibrah</b> (pelajaran), bukan sekadar cerita. Contoh: kaum Madyan yang curang dalam takaran dan timbangan, lalu pelajarannya adalah berlaku jujur dalam berdagang.","Peringatan bermanfaat bagi orang beriman (QS. Adz-Dzariyat: 55)."],
+ d:[D("إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ","“Sesungguhnya Kamilah yang menurunkan adz-Dzikr (Al-Qur'an), dan Kami pula yang menjaganya.”","QS. Al-Hijr: 9"),
+    D("وَذَكِّرْ فَإِنَّ الذِّكْرَىٰ تَنْفَعُ الْمُؤْمِنِينَ","“Berilah peringatan, karena peringatan bermanfaat bagi orang-orang beriman.”","QS. Adz-Dzariyat: 55")]},
+{p:["Orang-orang yang memusuhi Islam tidak hanya memakai senjata, tetapi juga <b>pemikiran, media, dan hiburan</b> untuk menjauhkan umat dari agamanya.","Allah menyebut mereka mengeluarkan harta untuk menghalangi manusia dari jalan Allah (QS. Al-Anfal: 36). Mereka juga tidak akan rela sampai kaum muslimin mengikuti jalan hidup mereka (QS. Al-Baqarah: 120).","<b>Bentuk bahaya:</b> hoaks dan syubhat (keraguan terhadap agama), konten pemecah belah, tontonan yang merusak akhlak dan rasa malu, hiburan yang melalaikan ibadah dan belajar, serta kecanduan layar yang menghabiskan waktu.","<b>Cara menjaga diri:</b> kuatkan ilmu agama lebih dulu, tabayyun sebelum percaya atau menyebarkan, pilih tontonan dan akun yang bermanfaat, batasi waktu layar, tanyakan hal yang meragukan kepada guru, dan ganti waktu sia-sia dengan amal.","Bacaan Al-Qur'an dan sejarah umat adalah benteng terbaik."],
+ d:[D("إِنَّ الَّذِينَ كَفَرُوا يُنْفِقُونَ أَمْوَالَهُمْ لِيَصُدُّوا عَنْ سَبِيلِ اللَّهِ","“Sesungguhnya orang-orang kafir menginfakkan harta mereka untuk menghalangi (orang lain) dari jalan Allah.”","QS. Al-Anfal: 36 (potongan awal)"),
+    D("وَلَنْ تَرْضَىٰ عَنْكَ الْيَهُودُ وَلَا النَّصَارَىٰ حَتَّىٰ تَتَّبِعَ مِلَّتَهُمْ","“Orang Yahudi dan Nasrani tidak akan rela kepadamu sampai engkau mengikuti agama mereka.”","QS. Al-Baqarah: 120 (potongan awal)")],
+ n:"Ayat-ayat ini menjelaskan bahaya serangan pemikiran, bukan izin berlaku zalim kepada orang per orang. Terhadap non-muslim yang tidak memerangi, Islam tetap memerintahkan berbuat baik dan adil (QS. Al-Mumtahanah: 8)."},
+{p:["<b>Tabayyun</b> = meneliti dan memastikan kebenaran berita sampai jelas, sebelum percaya, bertindak, atau menyebarkannya.","Perintahnya ada di QS. Al-Hujurat ayat 6, khusus bila pembawa berita adalah orang fasik.","Tujuannya agar kita tidak menimpakan musibah kepada suatu kaum karena kebodohan dan akhirnya menyesal.","Tafsir Ibnu Katsir: ayat ini banyak dikaitkan dengan al-Walid bin ‘Uqbah, yang diutus memungut zakat Bani al-Mustaliq lalu membawa laporan yang keliru. Nabi ﷺ kemudian memastikan kabar itu.","Praktik sekarang: cek siapa sumbernya, cari sumber kedua, tanyakan kepada yang berilmu, dan jika belum jelas, jangan disebarkan. Allah juga mengancam penyebar kabar keji di tengah orang beriman (QS. An-Nur: 19)."],
+ d:[D("يَا أَيُّهَا الَّذِينَ آمَنُوا إِنْ جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا أَنْ تُصِيبُوا قَوْمًا بِجَهَالَةٍ فَتُصْبِحُوا عَلَىٰ مَا فَعَلْتُمْ نَادِمِينَ","“Wahai orang-orang beriman, jika seorang fasik datang membawa berita, maka telitilah, agar kamu tidak menimpakan musibah kepada suatu kaum karena kebodohan, yang akhirnya kamu menyesali perbuatanmu.”","QS. Al-Hujurat: 6")]},
+{p:["Al-Qur'an adalah kalam Allah yang diturunkan pada bulan Ramadhan (QS. Al-Baqarah: 185) dan menjadi petunjuk ke jalan yang paling lurus (QS. Al-Isra’: 9).","Kemuliaan umat bergantung pada Al-Qur'an. Allah mengangkat derajat kaum dengan kitab ini dan merendahkan kaum lain (HR. Muslim, dari Umar). Karena itu umat akan mulia kembali bila menjadikannya pedoman hidup.","<b>Memuliakan Al-Qur'an:</b> bersuci sebelum membaca, membaca dengan tartil (QS. Al-Muzzammil: 4), diam mendengarkan saat dibacakan (QS. Al-A’raf: 204), menaruhnya di tempat terhormat, tidak meninggalkannya (QS. Al-Furqan: 30).","<b>Mulia dengan Al-Qur'an:</b> mempelajari, menghafal, memahami, mengamalkan, dan mengajarkannya."],
+ d:[D("خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ","“Sebaik-baik kalian adalah orang yang belajar Al-Qur'an dan mengajarkannya.”","HR. Al-Bukhari, dari Utsman"),
+    D("إِنَّ اللَّهَ يَرْفَعُ بِهَذَا الْكِتَابِ أَقْوَامًا وَيَضَعُ بِهِ آخَرِينَ","“Sesungguhnya Allah mengangkat derajat beberapa kaum dengan kitab ini dan merendahkan kaum yang lain.”","HR. Muslim, dari Umar")]},
+{table:[
+ ["الْحَيُّ","Al-Hayyu","Mahahidup dengan kehidupan sempurna, tanpa awal dan akhir. Hidup makhluk diawali ketiadaan dan diakhiri kematian.","QS. Al-Baqarah: 255"],
+ ["الْقَيُّومُ","Al-Qayyum","Berdiri sendiri dan terus mengurus semua makhluk. Sikap kita: bergantung kepada Allah sambil sungguh-sungguh beramal.","QS. Al-Baqarah: 255"],
+ ["الْمُمِيتُ","Al-Mumit","Maha Mematikan. Setiap yang hidup pasti mati dengan ketetapan Allah. Ingat mati agar bersiap beramal.","QS. Yunus: 56"],
+ ["الْمُحْيِي","Al-Muhyi","Maha Menghidupkan. Contoh: bumi yang mati dihidupkan lagi dengan hujan, dan manusia diberi kehidupan dari setetes air.","QS. Ar-Rum: 50"],
+ ["الرَّزَّاقُ","Ar-Razzaq","Maha Pemberi rezeki. Tetap bekerja karena bekerja adalah perintah dan sunnah, sambil yakin rezeki dari Allah.","QS. Adz-Dzariyat: 58"]],
+ p:["Al-Hayyu dan Al-Qayyum sering berpasangan: hidup-Nya sempurna dan Dia mengurus semua makhluk.","Al-Mumit dan Al-Muhyi juga berpasangan: hidup dan mati sepenuhnya di tangan Allah.","Dalam hadits tawakal, burung pergi pagi dalam keadaan lapar dan pulang kenyang. Burung pun berangkat mencari (HR. At-Tirmidzi)."],
+ d:[D("اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ","“Allah, tidak ada Tuhan selain Dia, Yang Mahahidup, Yang terus mengurus (makhluk-Nya).”","QS. Al-Baqarah: 255 (Ayat Kursi)"),
+    D("هُوَ يُحْيِي وَيُمِيتُ وَإِلَيْهِ تُرْجَعُونَ","“Dialah yang menghidupkan dan mematikan, dan kepada-Nya kamu dikembalikan.”","QS. Yunus: 56"),
+    D("إِنَّ اللَّهَ هُوَ الرَّزَّاقُ ذُو الْقُوَّةِ الْمَتِينُ","“Sesungguhnya Allah, Dialah Maha Pemberi rezeki, Pemilik kekuatan, dan Maha Kokoh.”","QS. Adz-Dzariyat: 58")]},
+{p:["<b>Nabi Yusuf ‘alaihissalam:</b> menanam tujuh tahun berturut-turut, membiarkan hasil panen di tangkainya kecuali sedikit untuk dimakan, lalu menyimpannya untuk tujuh tahun paceklik (QS. Yusuf: 47-49). Ini contoh perencanaan pangan tertua dalam Al-Qur'an.","<b>Masa Nabi ﷺ:</b> pasar diawasi agar adil. Sa’id bin Sa’id bin al-‘As diangkat sebagai <i>muhtasib</i> pertama di Makkah (<i>hisbah</i> = pengawasan pasar).","<b>Masa Umar bin Khattab:</b> ‘Am Ramadah (tahun abu, 18 H), paceklik besar di Hijaz. Umar membagikan persediaan dari lumbung dan baitul mal, meminta kiriman pangan dari Mesir dan Irak, serta menangguhkan pemungutan pajak dan hukuman.","<b>Umayyah:</b> membangun bendungan, kanal, dan kincir air. Tercatat 70 bendungan di Thaif. Umar bin Abdul Aziz memberi pinjaman kepada petani.","<b>Abbasiyah:</b> membangun kanal, saluran air, jembatan, serta meringankan pajak petani. Pelabuhan seperti Basra menjadi pusat perdagangan pangan.","<b>Andalusia:</b> memulihkan akuaduk, memperkenalkan irigasi acequia dan sakia, serta membawa tanaman baru seperti padi, tebu, jeruk, dan pisang. Ilmuwan seperti Ibn Bassal dan Ibn al-Awwam menulis buku pertanian. Mutu gandum diawasi agar tidak ada kecurangan.","<b>Kunci ketahanan pangan:</b> menanam dan mengairi, menyimpan cadangan, mengawasi pasar, membantu yang lemah, dan berbagi tanaman serta ilmu pertanian antarwilayah."],
+ d:[D("تَزْرَعُونَ سَبْعَ سِنِينَ دَأَبًا فَمَا حَصَدْتُمْ فَذَرُوهُ فِي سُنْبُلِهِ إِلَّا قَلِيلًا مِمَّا تَأْكُلُونَ","“Hendaklah kamu menanam tujuh tahun berturut-turut. Apa yang kamu panen, biarkan di tangkainya, kecuali sedikit untuk kamu makan.”","QS. Yusuf: 47")]},
+{p:["Sedih adalah perasaan manusiawi. Nabi ﷺ juga pernah bersedih. Yang dilarang adalah putus asa. Nabi Ya’qub berkata, “Hanya kepada Allah aku mengadukan kesusahan dan kesedihanku” (QS. Yusuf: 86).","<b>Doa pertama</b> sangat sering dibaca Nabi ﷺ (HR. Bukhari dari Anas): memohon perlindungan dari gundah, sedih, lemah, malas, kikir, penakut, beban utang, dan dikuasai orang lain.","<b>Doa Nabi Yunus</b> ketika dalam kesulitan di perut ikan (QS. Al-Anbiya’: 87). Nabi ﷺ bersabda bahwa tidak ada orang muslim yang berdoa dengannya untuk suatu hal kecuali Allah mengabulkannya (HR. At-Tirmidzi).","<b>Doa dari hadits Ibnu Mas’ud</b> (HR. Ahmad), memohon agar Al-Qur'an menjadi penyejuk hati, cahaya dada, penghilang sedih dan gundah.","Bersamaan dengan doa: shalat, dzikir, bercerita kepada orang tepercaya, dan bersabar."],
+ d:[D("اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْبُخْلِ وَالْجُبْنِ، وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ","“Ya Allah, aku berlindung kepada-Mu dari gundah dan sedih, lemah dan malas, kikir dan penakut, beban utang dan dikuasai orang.”","HR. Al-Bukhari, dari Anas"),
+    D("لَا إِلَٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ","“Tidak ada Tuhan selain Engkau, Mahasuci Engkau. Sungguh aku termasuk orang yang zalim.”","QS. Al-Anbiya’: 87; HR. At-Tirmidzi")],
+ n:"Daftar materi hanya menulis “doa ketika bersedih”. Bila ustadz mengajarkan satu bacaan tertentu, hafalkan yang itu terlebih dahulu."},
+{table:[
+ ["الْغَنِيُّ","Al-Ghaniy","Mahakaya, kekayaan-Nya tidak terbatas dan tidak bergantung pada makhluk. Justru manusialah yang butuh kepada-Nya.","QS. Fathir: 15"],
+ ["الْقَهَّارُ","Al-Qahhar","Mahakuasa dan Mahaperkasa, menundukkan segala sesuatu. Tidak ada makhluk yang bisa lari dari kekuasaan-Nya.","QS. Ar-Ra’d: 16"]],
+ p:["Hadits qudsi (HR. Muslim): andai manusia pertama sampai terakhir semuanya bertakwa, itu tidak menambah kerajaan-Nya sedikit pun. Andai semuanya durhaka, itu tidak mengurangi kerajaan-Nya sedikit pun. Maka ibadah kembali manfaatnya kepada kita.","Buah iman kepada Al-Ghaniy: tidak merasa Allah butuh amal kita, tidak iri pada harta orang, dan banyak bersyukur.","Buah iman kepada Al-Qahhar: tidak sombong, tidak merasa bisa lolos dari hisab, dan berhati-hati terhadap kezaliman. Fir’aun yang berkuasa pun ditenggelamkan."],
+ d:[D("يَا أَيُّهَا النَّاسُ أَنْتُمُ الْفُقَرَاءُ إِلَى اللَّهِ وَاللَّهُ هُوَ الْغَنِيُّ الْحَمِيدُ","“Wahai manusia, kamulah yang butuh kepada Allah, dan Allah Dialah Yang Mahakaya, Maha Terpuji.”","QS. Fathir: 15"),
+    D("وَهُوَ الْوَاحِدُ الْقَهَّارُ","“Dan Dialah Allah Yang Maha Esa, Maha Perkasa.”","QS. Ar-Ra’d: 16 (potongan akhir)")]},
+{p:["<b>Arti ayat:</b> “Ya Tuhan kami, janganlah Engkau condongkan hati kami kepada kesesatan setelah Engkau beri petunjuk kepada kami, dan karuniakanlah kepada kami rahmat dari sisi-Mu. Sungguh Engkaulah Al-Wahhab (Maha Pemberi).”","Menurut sebagian ulama tafsir, ini ucapan <i>ar-rasikhun fil ilmi</i> (orang yang mendalam ilmunya). Ulama lain memahaminya sebagai doa yang Allah ajarkan agar hamba memperbanyaknya.","<b>Kata kunci:</b> <i>la tuzigh</i> = jangan Engkau condongkan atau palingkan. <i>Ba’da idz hadaitana</i> = setelah Engkau beri petunjuk. <i>Min ladunka rahmah</i> = rahmat dari sisi-Mu. <i>Al-Wahhab</i> = Maha Pemberi tanpa pamrih.","<b>Pelajaran:</b> petunjuk adalah anugerah yang harus dijaga. Orang berilmu pun tetap khawatir hatinya menyimpang, jadi hati perlu diteguhkan dengan doa.","Hati bisa menyimpang bila kita sendiri berpaling dari kebenaran (QS. Ash-Shaff: 5), karena salah paham atau tergoda dunia. Maka doa harus berjalan bersama usaha menjaga diri."],
+ d:[D("رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً ۚ إِنَّكَ أَنْتَ الْوَهَّابُ","“Ya Tuhan kami, janganlah Engkau condongkan hati kami kepada kesesatan sesudah Engkau beri petunjuk kepada kami, dan karuniakanlah rahmat dari sisi-Mu. Sungguh Engkaulah Maha Pemberi.”","QS. Ali Imran: 8"),
+    D("يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَىٰ دِينِكَ","“Wahai Yang membolak-balikkan hati, teguhkan hatiku di atas agama-Mu.”","HR. At-Tirmidzi, dari Anas")]}
+];
+
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=t=>t.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+const L="abcd";
+
+/* RANGKUMAN */
+$("#map").innerHTML=T.map((t,i)=>`<button type="button" data-t="m${i}"><b>${i+1}</b><span>${t}</span></button>`).join("");
+$("#map").addEventListener("click",e=>{const b=e.target.closest("button");if(b)document.getElementById(b.dataset.t).scrollIntoView({behavior:"smooth"})});
+$("#mats").innerHTML=M.map((m,i)=>{
+  let h=`<section class="mat" id="m${i}"><h2><span class="no">${i+1}</span>${T[i]}</h2><div class="card">`;
+  if(m.table){h+=`<div class="tw"><table><thead><tr><th>Nama</th><th>Latin</th><th>Makna dan contoh</th><th>Dalil</th></tr></thead><tbody>${m.table.map(r=>`<tr><td class="ar" lang="ar">${r[0]}</td><td><b>${r[1]}</b></td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join("")}</tbody></table></div>`}
+  h+=`<ul class="pts">${m.p.map(x=>`<li>${x}</li>`).join("")}</ul>`;
+  h+=(m.d||[]).map(d=>`<div class="dalil"><p class="ar" lang="ar">${d.ar}</p><p class="tr">${d.tr}</p><span class="src">${d.src}</span></div>`).join("");
+  if(m.n)h+=`<div class="note">${m.n}</div>`;
+  return h+`</div></section>`}).join("");
+
+/* LATIHAN (soal baru, bukan soal ujian) */
+const Q=[
+[0,"Dalam doa kesucian jiwa, kata “Waliyyuha wa mawlaha” bermakna Allah adalah ….",["Pencipta dan Pemberi rezeki jiwa","Pelindung dan Penolong jiwa","Hakim dan Pemberi hukuman bagi jiwa","Guru dan Pembimbing jiwa"],1,"Wali dan maula berarti pelindung dan penolong."],
+[0,"Doa memohon ketakwaan dan kesucian jiwa ini diriwayatkan oleh Zaid bin Arqam dalam kitab ….",["Shahih Muslim","Shahih Bukhari","Sunan Abu Dawud","Muwaththa’ Malik"],0,"HR. Muslim."],
+[1,"Imam Asy-Syafi’i mengadu kepada gurunya, Waki’, tentang ….",["sulitnya mencari guru","buruknya hafalannya","kurangnya buku","jauhnya perjalanan menuntut ilmu"],1,"Waki’ lalu menasihatinya meninggalkan maksiat."],
+[1,"Sikap yang paling tepat di awal menuntut ilmu adalah ….",["menambah jumlah buku dulu","menyucikan jiwa dan memperbaiki niat","mencari guru paling terkenal","membandingkan diri dengan teman"],1,"Jiwa yang bersih dan niat yang lurus adalah fondasi ilmu."],
+[2,"Peristiwa pembelahan dada Rasulullah ﷺ terjadi ketika beliau tinggal bersama ….",["Abu Thalib","Halimah As-Sa’diyyah di Bani Sa’d","Khadijah di Makkah","kakeknya di Madinah"],1,"Beliau diasuh Halimah di perkampungan Bani Sa’d."],
+[2,"Malaikat yang membelah dada Rasulullah ﷺ adalah ….",["Mikail","Israfil","Jibril","Malik"],2,"Hadits Anas riwayat Muslim."],
+[2,"Hal yang dilihat Anas bin Malik pada dada Nabi ﷺ setelah peristiwa itu adalah ….",["bekas jahitan","luka terbuka","cahaya","tanda hitam"],0,"Anas berkata ia melihat bekas jahitan di dada beliau."],
+[3,"Ash-Shamad disebut dalam ….",["QS. Al-Fatihah ayat 2","QS. Al-Ikhlas ayat 2","QS. Al-Falaq ayat 1","QS. An-Nas ayat 1"],1,"“Allahush-shamad.”"],
+[3,"Orang yang mengimani Ash-Shamad akan ….",["menggantungkan hajatnya hanya kepada Allah dan tetap berusaha","berhenti bekerja","bergantung kepada jabatan","menolak bantuan orang lain"],0,"Bergantung kepada Allah tidak berarti berhenti berusaha."],
+[4,"Ayat “Dia menjadikan kamu pemakmurnya” (wasta’marakum fiha) terdapat dalam ….",["QS. Hud: 61","QS. Yusuf: 47","QS. Al-Hujurat: 6","QS. Al-Ikhlas: 2"],0,"Manusia diberi amanah memakmurkan bumi."],
+[4,"Syukur yang sempurna melibatkan ….",["hati saja","lisan saja","hati, lisan, dan anggota badan","harta saja"],2,"Syukur: hati mengakui, lisan memuji, anggota badan beramal."],
+[4,"Menurut hadits Anas, apa yang didapat penanam pohon bila buahnya dimakan burung?",["tidak ada","sedekah baginya","dosa","hukuman"],1,"HR. Bukhari dan Muslim."],
+[5,"Menurut QS. Fathir ayat 28, siapa yang paling takut kepada Allah?",["orang kaya","orang berilmu","orang kuat","orang muda"],1,"“Innama yakhsyallaha min ‘ibadihil ‘ulama.”"],
+[5,"“Ittaqillaha haitsuma kunta” artinya ….",["bertakwalah kepada Allah di mana pun engkau berada","bersyukurlah setiap hari","berdoalah setiap waktu","berhati-hatilah pada manusia"],0,"HR. At-Tirmidzi, Arbain an-Nawawi no. 18."],
+[5,"Cara yang tepat menumbuhkan rasa takut kepada Allah adalah ….",["mengenal nama dan sifat-Nya serta mengingat kematian","menghindari semua orang","menghafal syair","menyendiri selamanya"],0,"Mengenal Allah dan mengingat akhirat menumbuhkan khasyyah."],
+[6,"“Ad-dinun nasihah” artinya ….",["agama itu ibadah","agama itu nasihat","agama itu ilmu","agama itu akhlak"],1,"HR. Muslim dari Tamim ad-Dari."],
+[6,"Seseorang menolak nasihat karena tidak menyukai orang yang menasihati. Sifat ini paling dekat dengan ….",["tawadhu’","sabar","kibr (sombong)","qana’ah"],2,"Sombong: menolak kebenaran dan meremehkan orang."],
+[6,"Pada perang Ahzab, Rasulullah ﷺ menerima saran Salman Al-Farisi berupa ….",["menyerang lebih dulu","menggali parit","mundur ke Makkah","membuat benteng di gunung"],1,"Parit (khandaq) mengelilingi Madinah."],
+[7,"Dalam QS. Al-Hijr ayat 9, Allah menjamin bahwa Dia akan ….",["menjaga Al-Qur'an","mengampuni semua dosa","menambah rezeki","menurunkan malaikat"],0,"“Wa inna lahu lahafizhun.”"],
+[7,"Al-Qur'an menjadi adz-Dzikra bagi kita yang pelupa. Cara memanfaatkannya adalah ….",["menyimpannya rapi","membaca, merenungi, dan mengamalkannya berulang","hanya mendengarkan saat lomba","hanya membaca saat ujian"],1,"Pengingat bekerja bila dibaca, direnungi, dan diamalkan."],
+[7,"Pelajaran dari kisah umat terdahulu dalam Al-Qur'an disebut ….",["ibrah","fidyah","hijrah","qadha"],0,"Ibrah = pelajaran."],
+[8,"QS. Al-Anfal ayat 36 menyebut orang kafir menginfakkan harta untuk ….",["membantu fakir miskin","menghalangi manusia dari jalan Allah","membangun kota","memperbaiki jalan"],1,"Harta digunakan untuk menjauhkan manusia dari agama."],
+[8,"Sikap terbaik terhadap konten di internet yang membuat ragu terhadap agama adalah ….",["langsung menyebarkannya","bertanya kepada guru atau orang berilmu","mengabaikan semua ilmu","menutup diri dari semua orang"],1,"Syubhat dihadapi dengan ilmu dan bertanya kepada yang berilmu."],
+[8,"Berikut ini bahaya hiburan yang berlebihan di layar, kecuali ….",["melalaikan ibadah","menghabiskan waktu belajar","merusak adab dan rasa malu","menambah ketakwaan otomatis"],3,"Hiburan berlebihan tidak otomatis menambah takwa."],
+[9,"Bunyi “fatabayyanu” dalam QS. Al-Hujurat ayat 6 artinya ….",["maka marahlah","maka telitilah","maka laporkanlah","maka sebarkanlah"],1,"Perintah untuk meneliti dengan jelas."],
+[9,"Ayat tabayyun banyak dikaitkan dengan al-Walid bin ‘Uqbah yang diutus memungut zakat dari ….",["Bani Quraizhah","Bani al-Mustaliq","Bani Nadhir","Bani Qainuqa’"],1,"Menurut tafsir Ibnu Katsir."],
+[10,"“Khairukum man ta’allamal Qur’ana wa ‘allamahu.” Maksudnya ….",["terbaik adalah yang belajar dan mengajarkan Al-Qur'an","terbaik adalah yang paling kaya","terbaik adalah yang paling tua","terbaik adalah yang paling terkenal"],0,"HR. Al-Bukhari dari Utsman."],
+[10,"Al-Qur'an diturunkan pada bulan ….",["Muharram","Rajab","Ramadhan","Dzulhijjah"],2,"QS. Al-Baqarah: 185."],
+[11,"Dua nama Al-Hayyu dan Al-Qayyum disebut bersama dalam ….",["Ayat Kursi","QS. Al-Ikhlas","QS. Al-Falaq","QS. An-Nas"],0,"QS. Al-Baqarah: 255."],
+[11,"Orang yang meyakini Ar-Razzaq ketika rezekinya terasa sempit akan ….",["berhenti berusaha","mengambil yang haram","tetap berusaha halal, berdoa, dan bertawakal","menyalahkan takdir"],2,"Rezeki dijemput dengan cara halal dan hati bergantung kepada Allah."],
+[11,"Dalam QS. Yunus ayat 56, dua nama Allah yang terkait adalah ….",["Al-Muhyi dan Al-Mumit","Al-Awwal dan Al-Akhir","Al-Khaliq dan Al-Bari’","Ar-Rahman dan Ar-Rahim"],0,"“Huwa yuhyi wa yumit.”"],
+[11,"Ucapan seseorang, “Aku bisa sukses tanpa pertolongan Allah,” paling bertentangan dengan keimanan kepada ….",["Al-Qayyum","Al-Karim","Al-Ghaffar","As-Salam"],0,"Al-Qayyum: semua makhluk berdiri dengan pengurusan-Nya."],
+[12,"Tahun paceklik pada masa Umar bin Khattab disebut ….",["‘Am Fil","‘Am Ramadah","‘Am Jama’ah","‘Am Huzn"],1,"‘Am Ramadah (tahun abu), 18 H."],
+[12,"Petugas yang mengawasi pasar agar adil dan bermutu pada masa Islam disebut ….",["muhtasib","qadhi","mufti","muadzin"],0,"Muhtasib menjalankan hisbah."],
+[12,"Yang dibawa umat Islam ke Andalusia untuk memperkuat pertanian antara lain ….",["irigasi acequia dan tanaman baru seperti tebu dan jeruk","meriam","kapal selam","kereta uap"],0,"Teknik irigasi dan tanaman baru memperkaya pertanian Andalusia."],
+[13,"Doa “A’udzu bika minal hammi wal hazan” dibaca saat ….",["ingin kaya","sedang gundah dan sedih","memulai makan","masuk masjid"],1,"Memohon perlindungan dari gundah dan sedih."],
+[13,"Doa Nabi Yunus “La ilaha illa anta subhanaka…” diucapkan ketika beliau berada di ….",["gua","perut ikan","penjara","kapal Nuh"],1,"QS. Al-Anbiya’: 87."],
+[14,"Menurut QS. Fathir ayat 15, pihak yang butuh kepada Allah adalah ….",["Allah","manusia","malaikat","hanya orang miskin"],1,"“Antumul fuqara’ ilallah.”"],
+[14,"Kisah Fir’aun yang ditenggelamkan menunjukkan nama Allah ….",["Al-Qahhar","Ar-Rahim","Al-Wadud","As-Salam"],0,"Kekuasaan manusia tunduk kepada Al-Qahhar."],
+[15,"“La tuzigh qulubana” artinya ….",["janganlah Engkau condongkan hati kami","ampunilah dosa kami","berilah kami rezeki","kuatkanlah badan kami"],0,"Tuzigh berasal dari kata yang berarti menyimpang atau condong."],
+[15,"Doa dalam Ali Imran: 8 ditutup dengan penyebutan nama Allah ….",["Al-Wahhab","Ar-Razzaq","Al-Malik","Al-Qawiy"],0,"“Innaka antal-Wahhab.”"]
+];
+let list=[],done={},score=0;
+const flt=$("#flt");
+flt.innerHTML=`<option value="-1">Semua materi (${Q.length} soal)</option>`+T.map((t,i)=>`<option value="${i}">${i+1}. ${t} (${Q.filter(q=>q[0]===i).length})</option>`).join("");
+function build(shuffle){
+  const f=+flt.value;list=Q.filter(q=>f<0||q[0]===f);
+  if(shuffle){for(let i=list.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[list[i],list[j]]=[list[j],list[i]]}}
+  done={};score=0;$("#result").innerHTML="";
+  $("#quiz").innerHTML=list.map((q,i)=>`<div class="card q" id="q${i}"><span class="n">Soal ${i+1} · Materi ${q[0]+1}</span><p class="t">${esc(q[1])}</p><div class="opts">${q[2].map((o,j)=>`<button class="opt" type="button" data-q="${i}" data-o="${j}"><b>${L[j]}</b><span>${esc(o)}</span></button>`).join("")}</div><div class="exp" hidden></div></div>`).join("");
+  upd();
+}
+function upd(){const n=list.length,k=Object.keys(done).length;$("#score").textContent=`${score} / ${n}`;$("#prog").style.width=(n?k/n*100:0)+"%";
+  if(n&&k===n){const p=Math.round(score/n*100);$("#result").innerHTML=`<div class="result">Skor akhir ${score} dari ${n} (${p}%). ${p>=85?"Sangat baik, pertahankan.":p>=65?"Cukup baik. Pilih materi yang masih salah dan ulangi.":"Baca ulang rangkuman materinya, lalu coba lagi."}</div>`}}
+$("#quiz").addEventListener("click",e=>{
+  const b=e.target.closest(".opt");if(!b||b.disabled)return;
+  const i=+b.dataset.q,j=+b.dataset.o,q=list[i];if(done[i]!==undefined)return;
+  done[i]=j;if(j===q[3])score++;
+  const card=$("#q"+i);
+  card.querySelectorAll(".opt").forEach((o,k)=>{o.disabled=true;if(k===q[3])o.classList.add("ok");else if(k===j)o.classList.add("no")});
+  const ex=card.querySelector(".exp");ex.hidden=false;ex.innerHTML=`<b>${j===q[3]?"Benar.":"Kurang tepat."}</b> Jawaban: ${L[q[3]]}. ${esc(q[4])}`;
+  upd();
+});
+flt.addEventListener("change",()=>build(false));
+$("#shuf").addEventListener("click",()=>build(true));
+$("#reset").addEventListener("click",()=>build(false));
+build(false);
+
+/* ISIAN & ESAI latihan */
+const ISI=[
+["Doa memohon kesucian jiwa diriwayatkan oleh sahabat ….","Zaid bin Arqam (HR. Muslim)."],
+["Hati Rasulullah ﷺ dicuci dengan air … pada peristiwa pembelahan dada.","Zamzam."],
+["Surah Al-Ikhlas ayat 2 menyebut nama Allah ….","Ash-Shamad."],
+["Dua nama Allah yang disebut bersama dalam Ayat Kursi adalah … dan ….","Al-Hayyu dan Al-Qayyum."],
+["Nama Allah yang bermakna Maha Pemberi rezeki adalah ….","Ar-Razzaq."],
+["Petugas pengawas pasar pada masa Islam disebut ….","Muhtasib (tugasnya disebut hisbah)."],
+["Kepada Nabi Yunus ‘alaihissalam diajarkan doa di perut ikan yang diawali kalimat ….","Laa ilaaha illaa anta subhaanaka inni kuntu minazh zhaalimiin."],
+["Doa dalam Ali Imran ayat 8 ditutup dengan nama Allah ….","Al-Wahhab."],
+["Orang yang bersikap sombong menurut hadits adalah yang menolak … dan meremehkan manusia.","Kebenaran (al-haqq)."]
+];
+const ESS=[
+["Jelaskan bagaimana media sosial bisa menjadi jalan bagi pihak yang memusuhi Islam menjauhkan umat dari agamanya, dan apa yang kamu lakukan untuk menjaga diri!",["Media menyebarkan syubhat, hoaks, hiburan yang melalaikan, dan konten merusak akhlak (QS. Al-Anfal: 36).","Penjagaan: perdalam ilmu, tabayyun sebelum menyebarkan, pilih akun dan tontonan bermanfaat, batasi waktu layar, bertanya kepada guru."]],
+["Jelaskan hubungan antara bersyukur dan memakmurkan bumi, lalu berikan dua contoh amalnya!",["Syukur sempurna tidak berhenti di lisan, tetapi diwujudkan dalam amal. Allah menjadikan manusia pemakmur bumi (QS. Hud: 61).","Contoh: menanam pohon atau sayuran, tidak membuang makanan, menghemat air, menjaga kebersihan lingkungan."]],
+["Bagaimana caramu menjaga rasa takut kepada Allah saat tidak ada seorang pun yang melihat?",["Ingat bahwa Allah melihat (QS. Al-‘Alaq: 14) dan mengetahui yang tersembunyi.","Ingat kematian dan hisab, menjauhi tempat dan kesempatan maksiat, banyak dzikir dan membaca Al-Qur'an, bergaul dengan teman saleh."]],
+["Sebutkan tiga contoh cara umat Islam dahulu menjaga ketersediaan pangan, lalu jelaskan satu pelajaran untuk kita sekarang!",["Contoh: Nabi Yusuf menyimpan hasil panen; Umar bin Khattab membuka lumbung dan meminta kiriman pangan saat paceklik; kanal dan bendungan pada masa Umayyah dan Abbasiyah; muhtasib mengawasi pasar; Andalusia memperkenalkan irigasi dan tanaman baru.","Pelajaran: menanam dan menyimpan cadangan, tidak boros, saling membantu."]]
+];
+$("#isian").innerHTML=ISI.map((x,i)=>`<div class="card fc"><p class="t">${i+1}. ${esc(x[0])}</p><button class="rv" type="button" data-r="i${i}">Lihat jawaban</button><div class="ans" id="i${i}" hidden><b class="k">Jawaban:</b> ${x[1]}</div></div>`).join("");
+$("#essay").innerHTML=ESS.map((x,i)=>`<div class="card fc"><p class="t">${i+1}. ${esc(x[0])}</p><button class="rv" type="button" data-r="e${i}">Lihat kerangka jawaban</button><div class="ans" id="e${i}" hidden><ul class="pts">${x[1].map(p=>`<li>${p}</li>`).join("")}</ul></div></div>`).join("");
+document.addEventListener("click",e=>{const b=e.target.closest("[data-r]");if(!b)return;const a=document.getElementById(b.dataset.r);a.hidden=!a.hidden;b.textContent=a.hidden?(b.dataset.r[0]==="e"?"Lihat kerangka jawaban":"Lihat jawaban"):"Sembunyikan"});
+
+/* tab (hash) */
+const views=["rangkuman","latihan","esai"];
+function show(){
+  let v=location.hash.slice(1);if(!views.includes(v))v="rangkuman";
+  views.forEach(x=>{document.getElementById("v-"+x).hidden=x!==v});
+  $$(".tab").forEach(t=>t.setAttribute("aria-selected",t.dataset.v===v));
+}
+$$(".tab").forEach(t=>t.addEventListener("click",()=>{location.hash=t.dataset.v;window.scrollTo({top:0})}));
+window.addEventListener("hashchange",show);show();
+
+/* tema */
+$("#themeBtn").addEventListener("click",()=>{
+  const r=document.documentElement,dark=(r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches);
+  r.dataset.theme=dark?"light":"dark";
+});
+</script>
+
+</body></html>
