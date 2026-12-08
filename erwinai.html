@@ -290,6 +290,9 @@ footer {
   Erwin AI · Educational Assistant · erwinnov.web.id
 </footer>
 
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+  
 <script>
 const API_URL =
   "https://erwin-ai-api.erwinnov.workers.dev";
@@ -317,7 +320,9 @@ function addMessage(role, content) {
 
   const bubble = document.createElement("div");
   bubble.className = "bubble";
-  bubble.textContent = content;
+  bubble.innerHTML = DOMPurify.sanitize(
+  marked.parse(content)
+);
 
   wrapper.appendChild(bubble);
 
