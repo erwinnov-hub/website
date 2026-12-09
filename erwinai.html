@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fbfaf8">
+<meta name="description" content="ErwinAI — teman belajar, ruang bertanya, dan mitra berpikir.">
+<title>ErwinAI — Ruang Bertumbuh</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbfaf8;--panel:#fff;--ink:#20252d;--muted:#858b95;--line:#eceae6;--accent:#5369a8;--accent-dark:#40558f;--accent-soft:#eef1fa;--sidebar:#f5f4f1;--shadow:0 12px 40px rgba(35,42,60,.07)}
+*{box-sizing:border-box}html,body{height:100%;margin:0}body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);display:flex;overflow:hidden}button,textarea{font:inherit}button{cursor:pointer}
+.sidebar{width:258px;flex:0 0 258px;background:var(--sidebar);border-right:1px solid var(--line);padding:25px 18px;display:flex;flex-direction:column;gap:28px}
+.brand{display:flex;align-items:center;gap:11px;padding:0 7px}.brand-mark{width:38px;height:38px;border-radius:13px;background:#27334f;color:#fff;display:grid;place-items:center;font-size:20px;box-shadow:0 5px 14px #27334f24}.brand-name{font:800 17px 'Manrope',sans-serif;letter-spacing:-.6px}.brand-sub{font-size:11px;color:var(--muted);margin-top:1px;letter-spacing:.3px}
+.new-chat{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;padding:12px 14px;border:1px solid #dcdfe7;border-radius:12px;background:#fff;color:#35415e;font-weight:600;transition:.2s}.new-chat:hover{border-color:#aab5d3;background:#fafbff;transform:translateY(-1px)}
+.side-label{font-size:10px;text-transform:uppercase;letter-spacing:1.5px;color:#a0a3aa;font-weight:700;padding:0 9px;margin-bottom:-16px}.side-note{margin-top:auto;padding:16px 13px;border:1px solid #e7e5e0;border-radius:14px;background:#faf9f7}.side-note strong{display:block;font:700 12px 'Manrope',sans-serif;margin-bottom:5px}.side-note p{font-size:11px;line-height:1.6;color:var(--muted);margin:0}.side-footer{font-size:11px;color:#a0a3aa;padding:0 8px}
+.main{min-width:0;flex:1;display:flex;flex-direction:column;height:100dvh}.topbar{height:66px;flex:0 0 66px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 34px;background:rgba(251,250,248,.88)}.topbar-title{font:700 13px 'Manrope',sans-serif;color:#555d6b}.topbar-right{display:flex;align-items:center;gap:9px;color:var(--muted);font-size:11px}.status-dot{width:7px;height:7px;border-radius:50%;background:#70ae8a;box-shadow:0 0 0 3px #70ae8a20}
+.chat-shell{width:min(850px,100%);margin:0 auto;flex:1;min-height:0;display:flex;flex-direction:column;padding:0 34px}.chat{flex:1;min-height:0;overflow-y:auto;padding:34px 3px 22px;display:flex;flex-direction:column;gap:24px;scroll-behavior:smooth}.welcome{margin:auto 0;text-align:center;padding:34px 0 45px}.welcome-mark{width:54px;height:54px;border-radius:19px;background:linear-gradient(145deg,#eef1fa,#e3e8f6);color:var(--accent);display:grid;place-items:center;margin:0 auto 22px;font-size:26px}.eyebrow{font-size:10px;text-transform:uppercase;letter-spacing:2px;color:#9299a8;font-weight:700}.welcome h1{font:700 clamp(27px,4vw,38px) 'Manrope',sans-serif;letter-spacing:-1.5px;margin:12px 0 10px;color:#252b36}.welcome p{font-size:14px;line-height:1.75;color:#858b95;max-width:440px;margin:0 auto}.suggestions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;max-width:590px;margin:32px auto 0;text-align:left}.suggestion{border:1px solid var(--line);background:#fff;border-radius:14px;padding:15px 16px;display:flex;gap:12px;align-items:flex-start;text-align:left;color:#4b5361;transition:.2s;min-height:72px}.suggestion:hover{border-color:#c5cce0;box-shadow:0 5px 18px #29385c0b;transform:translateY(-2px)}.suggestion-icon{font-size:17px;line-height:1.3}.suggestion span:last-child{font-size:12px;line-height:1.5;font-weight:500}
+.message{display:flex;align-items:flex-start;gap:12px;width:100%;animation:appear .22s ease}.message.user{justify-content:flex-end}.avatar{width:29px;height:29px;flex:0 0 29px;border-radius:10px;background:#edf0f8;color:var(--accent);display:grid;place-items:center;font-size:15px;margin-top:3px}.bubble{max-width:min(760px,calc(100% - 45px));font-size:14px;line-height:1.68;overflow-wrap:anywhere}.assistant .bubble{padding:2px 0;color:#343b47}.user .bubble{max-width:min(570px,82%);padding:10px 15px;background:#eef0f6;color:#30394e;border-radius:17px 17px 5px 17px;line-height:1.55;font-size:13px;white-space:pre-wrap}.assistant .bubble p{margin:5px 0 9px}.assistant .bubble h1,.assistant .bubble h2,.assistant .bubble h3,.assistant .bubble h4{font-family:'Manrope',sans-serif;line-height:1.35;color:#252d3b;margin:17px 0 7px}.assistant .bubble h1{font-size:21px}.assistant .bubble h2{font-size:18px}.assistant .bubble h3{font-size:15px}.assistant .bubble ul,.assistant .bubble ol{padding-left:23px;margin:6px 0 10px}.assistant .bubble li{padding-left:2px;margin:3px 0}.assistant .bubble blockquote{margin:12px 0;padding:9px 14px;border-left:3px solid #aab5d3;background:#f5f6fa;color:#626b7b;border-radius:0 8px 8px 0}.assistant .bubble a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}.assistant .bubble table{border-collapse:collapse;width:100%;font-size:12px;margin:12px 0;display:block;overflow-x:auto}.assistant .bubble th,.assistant .bubble td{border:1px solid #e8e9ed;padding:8px 10px;text-align:left}.assistant .bubble th{background:#f4f5f8;font-weight:700}.assistant .bubble hr{border:0;border-top:1px solid var(--line);margin:17px 0}.assistant .bubble code{font-family:ui-monospace,SFMono-Regular,monospace;background:#f1f2f5;border-radius:5px;padding:2px 5px;font-size:.88em}.assistant .bubble pre{background:#202638;color:#eef1f8;padding:15px;border-radius:12px;overflow:auto;line-height:1.55;font-size:12px}.assistant .bubble pre code{background:none;padding:0;color:inherit}.message-actions{display:flex;gap:7px;margin:8px 0 0 41px}.copy-btn{border:0;background:transparent;color:#9a9eaa;padding:5px 7px;border-radius:7px;font-size:11px}.copy-btn:hover{background:#f0f1f5;color:#515d7a}.typing{display:flex;align-items:center;gap:10px;color:#9298a4;font-size:12px;padding:5px 0 5px 41px}.dots{display:flex;gap:4px}.dots i{width:5px;height:5px;background:#9aa5c1;border-radius:50%;animation:bounce 1s infinite}.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
+.composer-wrap{padding:12px 0 12px;background:linear-gradient(transparent,var(--bg) 18%)}.composer{background:#fff;border:1px solid #e7e6e3;border-radius:18px;padding:12px 13px 10px;box-shadow:var(--shadow);transition:border-color .2s,box-shadow .2s}.composer:focus-within{border-color:#c4cce0;box-shadow:0 12px 40px #35466d12}.composer textarea{display:block;width:100%;resize:none;border:0;outline:0;background:transparent;color:var(--ink);font-size:14px;line-height:1.55;min-height:43px;max-height:160px;padding:5px 6px}.composer textarea::placeholder{color:#a4a8b0}.composer-bottom{display:flex;align-items:center;justify-content:space-between;padding:5px 2px 0 6px}.composer-hint{font-size:10px;color:#a2a5ad}.send{width:36px;height:36px;border:0;border-radius:11px;background:#293550;color:#fff;font-size:19px;display:grid;place-items:center;transition:.2s}.send:hover{background:#40527d;transform:translateY(-1px)}.send:disabled{opacity:.4;cursor:not-allowed;transform:none}.disclaimer{text-align:center;color:#a5a7ae;font-size:10px;padding:0 0 13px}
+.mobile-brand{display:none}@keyframes bounce{0%,60%,100%{transform:translateY(0);opacity:.55}30%{transform:translateY(-4px);opacity:1}}@keyframes appear{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:760px){.sidebar{display:none}.topbar{height:58px;flex-basis:58px;padding:0 17px}.mobile-brand{display:flex;align-items:center;gap:8px;font:800 15px 'Manrope',sans-serif}.mobile-brand .brand-mark{width:30px;height:30px;border-radius:10px;font-size:16px}.topbar-title{display:none}.chat-shell{padding:0 17px}.chat{padding:22px 1px 15px;gap:20px}.welcome{padding:25px 0 30px}.welcome h1{font-size:28px}.welcome p{font-size:13px}.suggestions{gap:8px;margin-top:25px}.suggestion{padding:12px 10px;min-height:68px;gap:8px}.suggestion span:last-child{font-size:11px}.composer-wrap{padding-top:8px}.composer{border-radius:16px}.composer-hint{font-size:9px}.disclaimer{font-size:9px;padding-bottom:9px}.bubble{font-size:13px}.user .bubble{max-width:88%}}
+@media(max-width:390px){.suggestions{grid-template-columns:1fr}.suggestion{min-height:unset}.welcome{padding-top:10px}}
+</style>
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand"><div class="brand-mark">✦</div><div><div class="brand-name">ErwinAI</div><div class="brand-sub">RUANG BERTUMBUH</div></div></div>
+  <button class="new-chat" id="newChat"><span>＋</span> Percakapan baru</button>
+  <div class="side-label">Ruang eksplorasi</div>
+  <div class="side-note"><strong>Belajar dengan rasa ingin tahu.</strong><p>Mulai dari satu pertanyaan. Kembangkan pemahaman, temukan hubungan, dan bangun gagasan baru.</p></div>
+  <div class="side-footer">Erwin Novianto · erwinnov.web.id</div>
+</aside>
+<div class="main">
+  <header class="topbar">
+    <div class="mobile-brand"><div class="brand-mark">✦</div>ErwinAI</div>
+    <div class="topbar-title">Ruang percakapan</div>
+    <div class="topbar-right"><span class="status-dot"></span><span>Siap berdiskusi</span></div>
+  </header>
+  <main class="chat-shell">
+    <section class="chat" id="chat">
+      <div class="welcome" id="welcome">
+        <div class="welcome-mark">✦</div>
+        <div class="eyebrow">Ruang belajar dan berpikir</div>
+        <h1>Bangun pemahaman baru.</h1>
+        <p>Teman belajar, ruang bertanya, dan mitra berpikir.<br>Apa yang ingin kamu pelajari hari ini?</p>
+        <div class="suggestions">
+          <button class="suggestion"><span class="suggestion-icon">📖</span><span>Jelajahi makna menuntut ilmu dalam Islam</span></button>
+          <button class="suggestion"><span class="suggestion-icon">🌍</span><span>Telusuri sejarah peradaban Islam</span></button>
+          <button class="suggestion"><span class="suggestion-icon">∑</span><span>Pahami konsep matematika dengan mudah</span></button>
+          <button class="suggestion"><span class="suggestion-icon">✧</span><span>Kenali cara alam semesta bekerja</span></button>
+        </div>
+      </div>
+    </section>
+    <div class="composer-wrap">
+      <div class="composer">
+        <textarea id="prompt" rows="1" placeholder="Tuliskan pertanyaan atau gagasanmu..." aria-label="Tulis pesan"></textarea>
+        <div class="composer-bottom"><span class="composer-hint">Enter untuk mengirim · Shift + Enter untuk baris baru</span><button class="send" id="send" aria-label="Kirim pertanyaan">↑</button></div>
+      </div>
+    </div>
+    <div class="disclaimer">ErwinAI dapat membuat kesalahan. Periksa kembali informasi penting.</div>
+  </main>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+<script>
+const API_URL = "https://erwin-ai-api.erwinnov.workers.dev";
+const chat = document.getElementById("chat");
+const promptBox = document.getElementById("prompt");
+const sendButton = document.getElementById("send");
+let messages = [];
+let busy = false;
+
+marked.setOptions({ breaks: true, gfm: true });
+function scrollToBottom(){ chat.scrollTop = chat.scrollHeight; }
+function addMessage(role, content){
+  document.getElementById("welcome")?.remove();
+  const wrapper = document.createElement("div");
+  wrapper.className = "message " + role;
+  if(role === "assistant"){
+    const avatar = document.createElement("div"); avatar.className = "avatar"; avatar.textContent = "✦"; wrapper.appendChild(avatar);
+  }
+  const bubble = document.createElement("div"); bubble.className = "bubble";
+  if(role === "assistant") bubble.innerHTML = DOMPurify.sanitize(marked.parse(content));
+  else bubble.textContent = content;
+  wrapper.appendChild(bubble); chat.appendChild(wrapper);
+  if(role === "assistant"){
+    const actions = document.createElement("div"); actions.className = "message-actions";
+    const copy = document.createElement("button"); copy.className = "copy-btn"; copy.textContent = "Salin jawaban";
+    copy.addEventListener("click", async()=>{ try{await navigator.clipboard.writeText(content);copy.textContent="Tersalin ✓";setTimeout(()=>copy.textContent="Salin jawaban",1400);}catch{copy.textContent="Gagal menyalin";} });
+    actions.appendChild(copy); chat.appendChild(actions);
+  }
+  scrollToBottom();
+}
+function showTyping(){
+  const el=document.createElement("div");el.className="typing";el.id="typing";
+  el.innerHTML='<span>ErwinAI sedang merangkai jawaban</span><span class="dots"><i></i><i></i><i></i></span>';
+  chat.appendChild(el);scrollToBottom();
+}
+function resizeInput(){promptBox.style.height="auto";promptBox.style.height=Math.min(promptBox.scrollHeight,160)+"px";}
+async function sendMessage(text){
+  if(busy||!text.trim())return;
+  busy=true;sendButton.disabled=true;addMessage("user",text);messages.push({role:"user",content:text});messages=messages.slice(-20);
+  promptBox.value="";resizeInput();showTyping();
+  try{
+    const response=await fetch(API_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({messages})});
+    const data=await response.json();if(!response.ok)throw new Error(data.error||"Permintaan gagal.");if(!data.answer)throw new Error("Jawaban AI kosong.");
+    messages.push({role:"assistant",content:data.answer});messages=messages.slice(-20);addMessage("assistant",data.answer);
+  }catch(error){addMessage("assistant","Maaf, terjadi kendala: "+error.message+"\n\nSilakan coba kembali.");}
+  finally{document.getElementById("typing")?.remove();busy=false;sendButton.disabled=false;promptBox.focus();}
+}
+sendButton.addEventListener("click",()=>sendMessage(promptBox.value));
+promptBox.addEventListener("input",resizeInput);
+promptBox.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();sendMessage(promptBox.value);}});
+document.querySelectorAll(".suggestion").forEach(button=>button.addEventListener("click",()=>sendMessage(button.innerText.trim())));
+function resetChat(){if(busy)return;messages=[];chat.innerHTML=`<div class="welcome" id="welcome"><div class="welcome-mark">✦</div><div class="eyebrow">Ruang belajar dan berpikir</div><h1>Bangun pemahaman baru.</h1><p>Teman belajar, ruang bertanya, dan mitra berpikir.<br>Apa yang ingin kamu pelajari hari ini?</p><div class="suggestions"><button class="suggestion"><span class="suggestion-icon">📖</span><span>Jelajahi makna menuntut ilmu dalam Islam</span></button><button class="suggestion"><span class="suggestion-icon">🌍</span><span>Telusuri sejarah peradaban Islam</span></button><button class="suggestion"><span class="suggestion-icon">∑</span><span>Pahami konsep matematika dengan mudah</span></button><button class="suggestion"><span class="suggestion-icon">✧</span><span>Kenali cara alam semesta bekerja</span></button></div></div>`;bindSuggestions();promptBox.value="";resizeInput();}
+function bindSuggestions(){document.querySelectorAll(".suggestion").forEach(button=>button.addEventListener("click",()=>sendMessage(button.innerText.trim())));}
+document.getElementById("newChat").addEventListener("click",resetChat);
+</script>
+</body>
+</html>
